@@ -1,0 +1,4 @@
+line-length = 100
+target-version = "py311"
+# Vendored skills are other people's code; skills.py check covers them.
+extend-exclude = ["skills", ".claude", ".agents"]
