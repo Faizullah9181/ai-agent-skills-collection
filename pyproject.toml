@@ -1,0 +1,24 @@
+# Lets any computer install the client: uv tool install git+https://github.com/OWNER/REPO
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ai-agent-skills-collection"
+version = "0.1.0"
+description = "Set up, add and update agent skills and MCP servers for Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["agent-skills", "claude-code", "codex", "cursor", "gemini-cli", "github-copilot", "mcp"]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+agent-skills = "skills:cli"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["scripts/skills.py", "scripts/skills_extras.py"]
+sources = ["scripts"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["scripts/skills.py", "scripts/skills_extras.py"]
