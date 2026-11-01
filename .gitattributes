@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Vendored skills are kept byte for byte: catalog/lock.json holds their hashes.
+skills/** -text linguist-vendored

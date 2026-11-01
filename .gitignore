@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Local working notes and agent settings. These never go to GitHub.
+/.devlog/
+/.scratch/
+/.claude/
+/.agents/
+/CLAUDE.local.md
+/docs/agents/
+/docs/backlog.md
+/docs/github-listing.md
+/docs/research/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+.env
+.env.*
+!.env.example
+
+# Where this clone has installed skills
+.installed.json
