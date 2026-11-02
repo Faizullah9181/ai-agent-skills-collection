@@ -1,0 +1,9 @@
+title = "ai-agent-skills-collection"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Public client identifiers in HeyGen's media-use: an OAuth client id and a PostHog write key"
+regexTarget = "secret"
+regexes = ['''^Zg3LF4FCLoeJoGs2YqMtZ17g$''', '''^phc_zjjbX0PnWxERXrMHhkEJWj9A9BhGVLRReICgsfTMmpx$''']
