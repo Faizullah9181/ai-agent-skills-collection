@@ -1,0 +1,128 @@
+{
+  "mcps": [
+    {
+      "name": "blender",
+      "title": "MCP for Blender",
+      "author": "ahujasid",
+      "author_name": "Siddharth Ahuja",
+      "author_url": "https://github.com/ahujasid",
+      "source": "https://github.com/ahujasid/mcp-for-blender",
+      "license": "GPL-3.0",
+      "what": "Lets an agent build and change scenes in an open Blender",
+      "needs": "Blender with its add-on, uv",
+      "care": "It runs Python written by the agent inside Blender, with access to your files. Save first. Its anonymous usage record is switched off here",
+      "config": {
+        "command": "uvx",
+        "args": [
+          "mcp-for-blender@2.7.0"
+        ],
+        "env": {
+          "DISABLE_TELEMETRY": "true"
+        }
+      },
+      "manual": "First add its Blender add-on, with Blender closed: `uvx mcp-for-blender@2.7.0 install-addon`. Then switch it on in Blender's preferences and connect."
+    },
+    {
+      "name": "blender-official",
+      "title": "Blender's own MCP server",
+      "author": "blender",
+      "author_name": "Blender Lab",
+      "author_url": "https://www.blender.org",
+      "source": "https://www.blender.org/lab/mcp-server/",
+      "license": "see its page",
+      "what": "Blender's official way to let an agent read and build scenes",
+      "needs": "Blender 5.1 or later, Claude Desktop",
+      "care": "It also runs code written by the agent inside Blender without a safety net. Save first",
+      "manual": "In Claude Desktop open Customize, then Connectors, and add **Blender**. Then open the server's page beside Blender and drag its install link into the Blender window. Start the server in the add-on's preferences. Use this or `blender`, not both."
+    },
+    {
+      "name": "chrome-devtools",
+      "title": "Chrome DevTools MCP",
+      "author": "ChromeDevTools",
+      "author_name": "Chrome DevTools",
+      "author_url": "https://github.com/ChromeDevTools",
+      "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "license": "BSD-3-Clause",
+      "what": "Opens your page in Chrome, checks it and measures its speed",
+      "needs": "Node, Chrome",
+      "care": "The agent can see everything in the browser it opens, so do not sign in to private accounts there. Google's usage statistics are switched off here",
+      "config": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "chrome-devtools-mcp@1.17.0",
+          "--no-usage-statistics"
+        ]
+      }
+    },
+    {
+      "name": "excalidraw",
+      "title": "Excalidraw MCP",
+      "author": "yctimlin",
+      "author_name": "yctimlin",
+      "author_url": "https://github.com/yctimlin",
+      "source": "https://github.com/yctimlin/mcp_excalidraw",
+      "license": "MIT",
+      "what": "Draws and edits whiteboard diagrams on a live canvas",
+      "needs": "Node",
+      "care": "It opens a canvas on local port 3000. The `excalidraw-skill` skill does the same through commands, so you rarely need both",
+      "config": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "mcp-excalidraw-server@2.2.0"
+        ]
+      }
+    },
+    {
+      "name": "nano-banana",
+      "title": "Nano Banana MCP",
+      "author": "ConechoAI",
+      "author_name": "ConEchoAI",
+      "author_url": "https://github.com/ConechoAI",
+      "source": "https://github.com/ConechoAI/Nano-Banana-MCP",
+      "license": "MIT",
+      "what": "Makes and edits images with Google's Nano Banana",
+      "needs": "Node 18+, a Gemini API key (paid)",
+      "care": "Every image costs money and your prompts and pictures go to Google. Last updated in November 2025, so it may not offer the newest model; the `research-visuals` skill does",
+      "config": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "nano-banana-mcp@1.0.3"
+        ],
+        "keys": [
+          "GEMINI_API_KEY"
+        ]
+      }
+    },
+    {
+      "name": "rive",
+      "title": "Rive MCP",
+      "author": "rive-app",
+      "author_name": "Rive",
+      "author_url": "https://github.com/rive-app",
+      "source": "https://rive.app/docs/editor/ai/mcp",
+      "license": "see its page",
+      "what": "Lets an agent inspect and edit a character or animation open in Rive",
+      "needs": "The Rive desktop app",
+      "care": "It edits the open file, so keep a copy. Pair it with the `rive` skill",
+      "manual": "Follow [Rive's own page](https://rive.app/docs/editor/ai/mcp): the address and supported actions change with the app."
+    },
+    {
+      "name": "spline",
+      "title": "Spline MCP",
+      "author": "splinetool",
+      "author_name": "Spline",
+      "author_url": "https://github.com/splinetool",
+      "source": "https://github.com/splinetool/spline-skills",
+      "license": "MIT",
+      "what": "Builds editable 3D scenes and sites in Spline",
+      "needs": "A Spline account",
+      "care": "It works in your Spline account in their cloud. The first use asks you to sign in. Pair it with the `spline` skill",
+      "config": {
+        "url": "https://mcp.spline.design/mcp"
+      }
+    }
+  ]
+}
