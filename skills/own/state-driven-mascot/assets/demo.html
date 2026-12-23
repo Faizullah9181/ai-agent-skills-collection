@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mascot states</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; min-height: 100svh; display: grid; place-content: center; justify-items: center;
+    gap: 40px; font: 16px/1.5 system-ui, sans-serif; background: light-dark(#f6f3ee, #1d1b19);
+    color: light-dark(#23201d, #f2eee8); }
+  .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; padding: 0 24px; }
+  figure { margin: 0; display: grid; justify-items: center; gap: 12px; }
+  .row state-mascot { width: 104px; }
+  button { font: inherit; padding: 8px 16px; border-radius: 10px; border: 1px solid currentColor;
+    background: none; color: inherit; cursor: pointer; }
+</style>
+<state-mascot id="live" style="width: 220px"></state-mascot>
+<div class="row" id="buttons"></div>
+<div class="row" id="states"></div>
+<script defer src="./mascot.js"></script>
+<script type="module">
+  const live = document.querySelector('#live');
+  for (const state of ['idle', 'thinking', 'success', 'error', 'sleep']) {
+    const button = document.createElement('button');
+    button.textContent = state;
+    button.onclick = () => (live.state = state);
+    document.querySelector('#buttons').append(button);
+    const figure = document.createElement('figure');
+    figure.innerHTML = `<state-mascot state="${state}"></state-mascot><figcaption>${state}</figcaption>`;
+    if (state !== 'success' && state !== 'sleep') document.querySelector('#states').append(figure);
+  }
+</script>
+</html>
