@@ -1,0 +1,140 @@
+{
+  "name": "ai-agent-skills-collection",
+  "owner": {
+    "name": "AI Agent Skills Collection"
+  },
+  "metadata": {
+    "description": "Pinned, checked and credited skills for AI agents"
+  },
+  "plugins": [
+    {
+      "name": "ui-skills",
+      "description": "Interface craft: type, colour, spacing, buttons, badges, states and review",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/scrolltide/scrolltide-ui",
+        "./skills/own/pick-skill",
+        "./skills/anthropics/frontend-design",
+        "./skills/jakubkrehel/better-ui",
+        "./skills/jakubkrehel/better-layout",
+        "./skills/jakubkrehel/better-typography",
+        "./skills/jakubkrehel/better-colors",
+        "./skills/jakubkrehel/better-accessibility",
+        "./skills/jakubkrehel/better-writing",
+        "./skills/jakubkrehel/better-motion",
+        "./skills/jakubkrehel/better-interface",
+        "./skills/emilkowalski/emil-design-eng",
+        "./skills/emilkowalski/break-ui",
+        "./skills/kosta4a/tactile-design",
+        "./skills/heydamir/unslop"
+      ]
+    },
+    {
+      "name": "motion-skills",
+      "description": "Animation and interaction feel, plus GSAP",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/scrolltide/scrolltide-components",
+        "./skills/emilkowalski/animate",
+        "./skills/emilkowalski/choreograph",
+        "./skills/emilkowalski/gestures",
+        "./skills/emilkowalski/review-animations",
+        "./skills/greensock/gsap-core",
+        "./skills/greensock/gsap-scrolltrigger"
+      ]
+    },
+    {
+      "name": "sites-skills",
+      "description": "Whole pages: landing pages, sections, scroll films",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/own/reviews-section",
+        "./skills/moh4696/scroll-film",
+        "./skills/motionsites-ai/walk-in",
+        "./skills/juliobsz/jury",
+        "./skills/coreyhaines31/copywriting"
+      ]
+    },
+    {
+      "name": "three-d-skills",
+      "description": "Three.js, shaders, WebGL backgrounds and 3D assets",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/scrolltide/scrolltide-shaders",
+        "./skills/moh4696/threejs-scene",
+        "./skills/moh4696/site-check",
+        "./skills/cloudai-x/threejs-react-three-fiber",
+        "./skills/cloudai-x/threejs-asset-pipeline"
+      ]
+    },
+    {
+      "name": "mascots-skills",
+      "description": "Characters that live on a page and react",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/own/state-driven-mascot",
+        "./skills/nilbuild/page-mascot",
+        "./skills/moh4696/cursor-rig",
+        "./skills/moh4696/alpha-cutout"
+      ]
+    },
+    {
+      "name": "video-skills",
+      "description": "Launch videos, demos, captions, sound and editing",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/heygen-com/hyperframes",
+        "./skills/heygen-com/hyperframes-cli",
+        "./skills/heygen-com/hyperframes-registry",
+        "./skills/heygen-com/media-use",
+        "./skills/kajisho5/ffmpeg-skill",
+        "./skills/latent-spaces/brag-slim",
+        "./skills/gmpetrov/screenplay",
+        "./skills/barty-bart/sound-effects"
+      ]
+    },
+    {
+      "name": "decks-skills",
+      "description": "PowerPoint and HTML slides, story, charts and diagrams",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/anthropics/pptx",
+        "./skills/zarazhangrui/frontend-slides",
+        "./skills/andreworia/ghost-deck-skeleton",
+        "./skills/andreworia/action-title-writer",
+        "./skills/andreworia/partner-review-checklist",
+        "./skills/cathrynlavery/diagram-design",
+        "./skills/orron/epic-infographics",
+        "./skills/caylent/tufte-data-viz"
+      ]
+    },
+    {
+      "name": "engineering-skills",
+      "description": "Specs, tests, debugging, review, performance and accessibility",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/mattpocock/grilling",
+        "./skills/mattpocock/tdd",
+        "./skills/mattpocock/diagnosing-bugs",
+        "./skills/mattpocock/matt-code-review",
+        "./skills/mattpocock/writing-for-agents",
+        "./skills/addyosmani/spec-driven-development",
+        "./skills/addyosmani/frontend-ui-engineering",
+        "./skills/addyosmani/accessibility",
+        "./skills/addyosmani/performance",
+        "./skills/addyosmani/core-web-vitals",
+        "./skills/addyosmani/seo",
+        "./skills/addyosmani/web-quality-audit",
+        "./skills/microsoft/playwright-cli"
+      ]
+    }
+  ]
+}
