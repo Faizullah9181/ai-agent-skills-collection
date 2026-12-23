@@ -979,6 +979,8 @@ def generated(catalog: dict) -> dict[Path, str]:
         if start in text and end in text:
             before, after = text.split(start)[0], text.split(end)[1]
             pages[README] = f"{before}{start}\n{render_credits(catalog)}\n{end}{after}"
+    if (ROOT / "site").is_dir():
+        pages[ROOT / "site" / "data.js"] = extras.render_site(ROOT, catalog)
     return pages | extras.pages(ROOT)
 
 
