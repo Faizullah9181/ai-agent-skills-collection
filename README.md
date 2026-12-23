@@ -3,6 +3,10 @@
 **222 skills for Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot, by 72 authors, plus MCP
 servers and references. One command to set up, add and update them.**
 
+**[Browse every skill on the website](https://faizullah9181.github.io/ai-agent-skills-collection/)**
+
+[![The website: 222 skills as 3D toys around the words Hand your agent the right skill](site/preview.jpg)](https://faizullah9181.github.io/ai-agent-skills-collection/)
+
 Agent skills (`SKILL.md`) for engineering, UI and web design, 3D websites, animation, mascots, video,
 PowerPoint and slide decks. More kinds, such as model training and AI examples, will follow.
 
@@ -14,7 +18,7 @@ This is a collection for personal development use. Almost everything in it was m
 | [`skills/`](skills) | How to do a job, by author |
 | [`mcps/`](mcps/README.md) | 7 MCP servers: tools for the agent, such as Blender and Chrome, with setup for each agent |
 | [`references/`](references/README.md) | 39 libraries, apps and prompt collections, by topic |
-| [`site/`](site/index.html) | The web page: every skill as a 3D toy, with search. Open `site/index.html` in a browser |
+| [`site/`](site) | The source of [the website](https://faizullah9181.github.io/ai-agent-skills-collection/): every skill as a 3D toy, with search |
 | [`docs/`](docs/README.md) | Which skill when, and how it works |
 
 ## Install on any computer
