@@ -1,0 +1,1097 @@
+{
+  "3d-feature-objects": {
+    "repo": "MengTo/Skills",
+    "sha": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+    "hash": "513206416ddc330e6551c2938ea74909e9062116a1cca9374f319735dfd08fc6"
+  },
+  "accessibility": {
+    "repo": "addyosmani/web-quality-skills",
+    "sha": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "hash": "0607596a67a4a79fbd20238116ab2c35805b3473821c65818371ad0258363e65"
+  },
+  "accessibility-engineering": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "12e758a1cec0ae52ef65a127664ec9d0de7b795773ed384b36e73595c7fc8239"
+  },
+  "action-title-writer": {
+    "repo": "andreworia/claude-powerpoint-skills",
+    "sha": "45f80c2fab1ea7fc4d78b09b3c7c51d0ab4fc44a",
+    "hash": "dfdb87f98d48b032602bf660fc2821859f0e02fc4306c8488fa293c46f2c0d36"
+  },
+  "alpha-cutout": {
+    "repo": "Moh4696/open-3d-skills",
+    "sha": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+    "hash": "ad7ae0675ee7c41f2d4e272732ec693a5a586439b8ccb4d11696981f049a2143"
+  },
+  "animate": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "9b5cd5ea55efb7460a650043f3ab54cec7c3342e2609b2fecbd051f239fad542"
+  },
+  "animate-expo": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "b3b5681e7d43da8d664b80d8640b62992f03cc914dd0a329becba16c8178af07"
+  },
+  "animation-performance": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "abb088900064a1fed23bc53cb970e8098a7b71a152f8f8027b43920d07226abf"
+  },
+  "animation-vocabulary": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "246c97554b5f51f8b2a569a16ad1a12aefcb907c38814ca3e8361ecf00d7a91b"
+  },
+  "api-and-interface-design": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "2ce5dc068b589606db188baa5d413139e042d184ea0ec8040f4c8f66c0d236ad"
+  },
+  "apple-design": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "1021bb6d626b11f58a6ca55357766dd141dd5a59594ccb909fae2a1bdce9cf88"
+  },
+  "ask-emil": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "d7c696e50dd0a28046cf75f78650a21c425fa78df9775a933f8d546b408b4dc2"
+  },
+  "ask-matt": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "319c6a2b3916d37ef702bbdb7e7c747b1ff456f006832bd60dbb15bd1461f437"
+  },
+  "ask-sonner": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "21703e7b8b2d14e044d01206e79ff42a9bd67be9f5c8ab43859476c63eba8642"
+  },
+  "audit-reference-originality": {
+    "repo": "MengTo/Skills",
+    "sha": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+    "hash": "718405c7ec5f7d51a9ca510ac5551d84df703ade322e382d6d639876512ddf1f"
+  },
+  "authentic-product-representation": {
+    "repo": "dembrandt/dembrandt-skills",
+    "sha": "28a409aedbcc02eb0aed4931d4bee0004fd3560d",
+    "hash": "9f7478a3b4044fe4250bebd309c33227c0b1b16c757f56fb7bc82591bf30f9c1"
+  },
+  "awwwards": {
+    "repo": "juliobsz/skills",
+    "sha": "9532295aa6e02a84225c5f41dcbe81386e8e1ca6",
+    "hash": "556a75d422bc83666d55984bb14ecc35db892628911b6e670e5eb7c588019198"
+  },
+  "banana3-25d-parallax": {
+    "repo": "maobao-ai/banana3-25d-parallax",
+    "sha": "a78e63015e6cb18a83f02917c18af2d3cd704623",
+    "hash": "7d0aef99fa7a10392b710f52ce0e5755c3cf8aa0385cb112f279fc7034cf1650"
+  },
+  "banana3-3d-poster": {
+    "repo": "maobao-ai/banana3-3d-poster",
+    "sha": "c617857286056bf643f6b0ff0b1d535c4d77db1d",
+    "hash": "cd816dfd609bae380b6ad763f7de98eb25ba836ef3fc95f6f84089b0d5b50881"
+  },
+  "best-practices": {
+    "repo": "addyosmani/web-quality-skills",
+    "sha": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "hash": "6cee15fd55bb51339fd0f6ae067a6da5db6a43786629be49b89dd9ddf4744fb3"
+  },
+  "better-accessibility": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "4fdf19b1fcfc746e90ad2511e64ae9b2233c53a665a9157a35db29e4237cacfb"
+  },
+  "better-colors": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "8300e2443b1ee50e4d10318bd064cbee8b0dc1ebe78184a9e209c64b143255e4"
+  },
+  "better-interface": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "74bec097ca7882f74da3eb861062fe23bef6cc181160a19d71b6aeb4f606751c"
+  },
+  "better-layout": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "ba2f5b78185ca3b5adca78cdc6eaf1d2ccf1524ebade8a82f20547b2255674b5"
+  },
+  "better-motion": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "878ebfd465095f065a64f796eb3df5f65a8ce04d633a673cb7eed9b423d43a96"
+  },
+  "better-typography": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "a35f4673d539cea0d83abc086be22043f95745f339bc760b013fde4f8bd7ce0f"
+  },
+  "better-ui": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "917af2143be003a2ceda454c6e1e6e9c1dfe2fba167f3539466c0e2961a6ed6b"
+  },
+  "better-writing": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "d493fede69acfdf36beeaab3ff9375a40a54b25d8df0b70a26250fc4fb77361e"
+  },
+  "board-narrative-scqa": {
+    "repo": "andreworia/claude-powerpoint-skills",
+    "sha": "45f80c2fab1ea7fc4d78b09b3c7c51d0ab4fc44a",
+    "hash": "7118da5009678ad09c719d71bb8cabd2b5c93f75fd2a8e5576a869ea579f347a"
+  },
+  "brag-slim": {
+    "repo": "latent-spaces/brag",
+    "sha": "51a7c5adb8d8dbd766882b12aa35dd167dfa358f",
+    "hash": "3c8a3993050df813d2c043cadc1f0028f23f87bbc58cde9548670353597e2341"
+  },
+  "brand-identity": {
+    "repo": "fatihaydost/brand-identity-skill",
+    "sha": "4639362602153ddeed49b593dd7f286bfa9627c2",
+    "hash": "523690298fcbe049c91154db5f3f06cc2d7845d80809e6b475f3045ce319acc9"
+  },
+  "break-ui": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "1bed4547b676f6c82f7f81976f01772936f82a6bdc1466f8e7d2a3a9ad4b413f"
+  },
+  "brief2motion": {
+    "repo": "qualixar/brief2motion",
+    "sha": "d67dcfa45d49ac58dcf8d6b14729436737cad0ab",
+    "hash": "5517b63edecbffb892ce9df1911b6b7a9554996917907642f5ec9dc16f2e3c9c"
+  },
+  "browser-testing-with-devtools": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "e8b573beb5c06dab1a9f93240a5dd260f814afdd3dc2fc8e487d6f37ea393720"
+  },
+  "build-threejs-scroll-worlds": {
+    "repo": "MengTo/Skills",
+    "sha": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+    "hash": "2f4de950476e04b6f4d567b8d4dbbf08867a3784385a2f7377be1c72a3453d06"
+  },
+  "button-states": {
+    "repo": "dembrandt/dembrandt-skills",
+    "sha": "28a409aedbcc02eb0aed4931d4bee0004fd3560d",
+    "hash": "a08f942c56a8b4515b377f48c4eb42a515724b91c4548d33ecc84d055b196102"
+  },
+  "canvas-design": {
+    "repo": "anthropics/skills",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "hash": "b9ae310f12090043d02f69749c78436707c50258051bfd4fe6219041552c8193"
+  },
+  "case-file-story": {
+    "repo": "https://bruce-case-story-file.pages.dev",
+    "sha": "c952fd6efb4e367dc705c3eb170e4e5a0d4b64afd558be88ecb9a25a42973a3e",
+    "hash": "4e48bd6f2908fbe968578166086d4ba70e6a305f7b60a66ddeacdf2728b58be2"
+  },
+  "chart-to-message-mapper": {
+    "repo": "andreworia/claude-powerpoint-skills",
+    "sha": "45f80c2fab1ea7fc4d78b09b3c7c51d0ab4fc44a",
+    "hash": "66f3e1eff2dfc2c454eb6b873fb3382944bc256eb537a0327b1e22af8dd36cc6"
+  },
+  "choreograph": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "a93b1a9882b5a2abfcddd017679dcdfa17d722091c0f8ec8907b6712db4898bb"
+  },
+  "chrome-devtools": {
+    "repo": "ChromeDevTools/chrome-devtools-mcp",
+    "sha": "63443d4fc3bca946e2045c97a90f109273b5e76b",
+    "hash": "a92a352094246f89647cccf57f48672a086ca66b3e8bb3f9f389fd17c241e1f0"
+  },
+  "ci-cd-and-automation": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "a72374d3e3039c3eab319855d09b66b3ae6a5f4407ee89fa7b84139553f78bf9"
+  },
+  "cinematic-scroll": {
+    "repo": "MustBeSimo/web-design-studio",
+    "sha": "e967ba4467e09164f3c89ce9568606fd0013c628",
+    "hash": "62d08e58c0c143127d407ccc883421c92be9cb9319c86962f2f9363f29b5cdb0"
+  },
+  "clone-website": {
+    "repo": "JCodesMore/ai-website-cloner-template",
+    "sha": "d0aa509f43e6f73a06ec391f88f8ab4c2a8aa79c",
+    "hash": "d23e7d6857e807dfc198b03368008497f8ab8eff695da1c3609c6f82f63d8511"
+  },
+  "code-review-and-quality": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "800c1573fff4c6f44f8b6a7c389202b5109e1c1ad224757bbb9bd65088968c0a"
+  },
+  "code-simplification": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "3dc586c6d0a488fdb5e331565066c2b0b0c46beaa89467b9edf64b11bb567e37"
+  },
+  "codebase-design": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "cedc695ad12145b0c18917f26ef16f72da12277980434108aa339d718994b990"
+  },
+  "color-expert": {
+    "repo": "meodai/skill.color-expert",
+    "sha": "5bf7c7704d56bccc6aeea38c36bcf449abe56a6c",
+    "hash": "fff0e16156dd7154c33216511b7c05e75d5d180e95d253bfa3a46c098f8e18aa"
+  },
+  "constraint-driven-development": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "e9f61b4954c11e6892f45849b0acf899cbad781d0d7eacfe8ea2b5d5d9fe9eff"
+  },
+  "context-engineering": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "d6f8a7a5359dcd00046099475230ee0d1472b8e74020861df3fe0552d4f806fb"
+  },
+  "copy-editing": {
+    "repo": "coreyhaines31/marketingskills",
+    "sha": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "hash": "8f240d4306d14d8ca6309e94b015df1f9db1a7d03702220657fb18c658a61ebb"
+  },
+  "copywriting": {
+    "repo": "coreyhaines31/marketingskills",
+    "sha": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "hash": "a343bf22f6aad006c8f3e8305c0674c1819091405296e05f66ae2d5d994b9470"
+  },
+  "core-web-vitals": {
+    "repo": "addyosmani/web-quality-skills",
+    "sha": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "hash": "d6a3ca8c965ec586470a4baf7f7f508fd0d71ea848380127435857ab4fbd4330"
+  },
+  "craft-states": {
+    "repo": "diego3g/craft",
+    "sha": "a61231f83f6c299663858a25369681643aa14a6e",
+    "hash": "7a8d81e215103fc6074a606fc16312d35a9892030448caecaa9ecf57524529e0"
+  },
+  "create-design-md": {
+    "repo": "ibelick/skills",
+    "sha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
+    "hash": "fa00282e69be9cd6924165379dd29ac0ba06b336cf60244523e7d410e08f36a5"
+  },
+  "cro": {
+    "repo": "coreyhaines31/marketingskills",
+    "sha": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "hash": "1ec864af8a6acc572fe72ca28c41e8727469d994c80625aa51defc2c323db9f4"
+  },
+  "cursor-rig": {
+    "repo": "Moh4696/open-3d-skills",
+    "sha": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+    "hash": "b5ef4323e445a703b3e4a012e17e1b76883026945cfa1e69fab6ee61e9a778c4"
+  },
+  "dashboard-design": {
+    "repo": "abdiraimov-otabek/dashboard-design-skill",
+    "sha": "16253ae8fdb9a04c397baa3f58afc1de90b82d06",
+    "hash": "0465e7190888d6414e4afb560386e0d25ded4af0dbe150ebde4a46dec9206bde"
+  },
+  "debugging-and-error-recovery": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "c7c38f3913064043e30d2071293b9dcfec18b294e9be031c50c212503454e3f1"
+  },
+  "deprecation-and-migration": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "d07da6ec1b5e4c7ac95701cc62efd3d9cf8d3dc02eb1e5d603b86c9bce488fe5"
+  },
+  "device-frames": {
+    "repo": "ibelick/skills",
+    "sha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
+    "hash": "c0ff360f19f653a3e06b255e38c21238829d980928cbc2288415b1feff9b7900"
+  },
+  "diagnosing-bugs": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "2daac8f37119a3422a3836709cfd686805d1f4b200fe247d57a3c1be714638a2"
+  },
+  "diagram-design": {
+    "repo": "cathrynlavery/diagram-design",
+    "sha": "70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
+    "hash": "fba726c5a2b69891d9dc4d2a72fb45ae59c1eb5eae3f81866fbfbb0003adb6fa"
+  },
+  "documentation-and-adrs": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "f83a3cba061f1ce4be217003c230ba08485e1a145bf63446ba0f6e3f482e7e60"
+  },
+  "domain-modeling": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "cdde93dba8db5a769dbb574af7f0bc85b199950285a811978c630b4e45236c89"
+  },
+  "doubt-driven-development": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "00c894ca18b842dd9224a2ce3402f5aa87279c5ec0b518e66944ca12c81eac6b"
+  },
+  "emil-design-eng": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "7938c790910f6f4bd3dc7e48fdf8aff7d7b6b7107a0b61f899f619875f882e54"
+  },
+  "emil-prototype": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "cfcf94bef7cf94e12f12ccdd050265f135d87c316c59d60d8579926cdafa0fb5"
+  },
+  "epic-infographics": {
+    "repo": "OrRon/EpicInfographics",
+    "sha": "bf97e589df21302aacb24d9c7631393e81b9a015",
+    "hash": "58987902989637144e1dfb42961f683ab1f4f1898e6536b439a54ba1c2d91f95"
+  },
+  "excalidraw-skill": {
+    "repo": "yctimlin/mcp_excalidraw",
+    "sha": "4104b33b0c8b97d7a30fafa88b378fe47616969b",
+    "hash": "2c84f19504e7412b93ab2a2b9f908e38c6d1467a951b963268f8c20031a1391c"
+  },
+  "explainroo": {
+    "repo": "vincentsch/explainroo",
+    "sha": "5dbd3af80c278d3646afd0da0a4e524032cf52d8",
+    "hash": "25045b2d144b0f26bae68e6bccabd77f6644cafbb032f6a35cdb34b33efd3546"
+  },
+  "exploded-view": {
+    "repo": "Moh4696/open-3d-skills",
+    "sha": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+    "hash": "9af7f950e6c88189549d6b87de0de095dc098a9b82d6c1249c945a52988f5221"
+  },
+  "expo-mascot": {
+    "repo": "expo/skills",
+    "sha": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+    "hash": "1119e76e213cf1e8b1db47860fb3625428016df3b9e8b5c83a438b3e6f45342b"
+  },
+  "extract-design-md": {
+    "repo": "google-labs-code/stitch-skills",
+    "sha": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+    "hash": "253fd7071f1f7fd7984f1bb8d9f0ab78622f0ee16bf2615c82cd8bae40f78f13"
+  },
+  "extract-taste": {
+    "repo": "ibelick/skills",
+    "sha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
+    "hash": "52dff1293c1c7bb5e92c4fa44fd7c5c540d2db55ab0f94e8890f1aea17ae0e2e"
+  },
+  "ffmpeg-skill": {
+    "repo": "kajisho5/ffmpeg-skill",
+    "sha": "69925be3fd4041630b760909738442b5b3cdc516",
+    "hash": "dbcad204e3eee4f804a1b7fe79262b7316234b7412dd2698684d3cd1a0210e0c"
+  },
+  "filming-software": {
+    "repo": "ibelick/skills",
+    "sha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
+    "hash": "028098c44291be20541215dccc5c388859b376cbf394e52ddbddcf344b5440b5"
+  },
+  "find-animation-opportunities": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "efea7a30361dffa73f3f5b4b55871f1f5e1c7cee1419193d80cc884ce529dd29"
+  },
+  "fix-layout-shift": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "84681bd5129180facced3769cc4cd53e44d9f56181d2022daf984ac1fd047184"
+  },
+  "frame-capture": {
+    "repo": "Moh4696/open-3d-skills",
+    "sha": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+    "hash": "6a3b3fd01dfd267ee17bac3081611d0e15f95de1b48786b773feedf659a19cef"
+  },
+  "frontend-design": {
+    "repo": "anthropics/skills",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "hash": "d43ace63d22e3502ab5c53b63138dafd0431ed5fd2fa63320285c8167ab27de6"
+  },
+  "frontend-slides": {
+    "repo": "zarazhangrui/frontend-slides",
+    "sha": "9906a34d640d2111f724544cbc50f7f130569ae1",
+    "hash": "c2eb5bf74bee7b305d9da1d65b8aef12a2d5844fda13432f894c1e9f85c618b1"
+  },
+  "frontend-ui-engineering": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "07cb38b8d72be8e34d0a1138d38efc8f7fafc5a6805f09f23919af7f95dda1f6"
+  },
+  "gemini-frontend-design": {
+    "repo": "google-gemini/demolab",
+    "sha": "5fea8df7114d443f147665f2c9917889361c1444",
+    "hash": "cf12d71a1323d79b7685ffb68dc78da932eeab40fedac387458c02defb11e388"
+  },
+  "gestures": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "5afd6c97200d17fb63c7c1127defa8730ce63852d36ad2353aaafc3e69cd25f2"
+  },
+  "ghost-deck-skeleton": {
+    "repo": "andreworia/claude-powerpoint-skills",
+    "sha": "45f80c2fab1ea7fc4d78b09b3c7c51d0ab4fc44a",
+    "hash": "bb6a82e0d2de7bef9cf1c1a35a5aa0ab8c36d75ffe0a1e01712939acd19252ed"
+  },
+  "git-guardrails-claude-code": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "1152a9fb3e9b3b0ca8ce4e5b7f803c9ec8c764502c5c09b24dbefdaa158d5ac4"
+  },
+  "git-workflow-and-versioning": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "78965c1e5035925227b64d12e56428804d51daf7f85f128eeb4ee4996922b212"
+  },
+  "gradient-backdrops": {
+    "repo": "nonlineartom/gradient-backdrops",
+    "sha": "ddad93da04280f83f3cf25898a1f1cbdf001385e",
+    "hash": "0627dd81c68fd55f285dea00a44464f8a9f568565da9f9259f426192ff18b5e9"
+  },
+  "grill-me": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "783a39d431a4f82281eaa8fd6cb109dd6cac72c03a968655606034205059bbd5"
+  },
+  "grill-with-docs": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "125bad2794dccd33d56193332018e83d9abc4411355adeb7ec4714ce4bfb6ce5"
+  },
+  "grilling": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "5b3e631dd012a7faa1677da73c54757e425172636aca803b339bbf1f88a8b395"
+  },
+  "gsap-core": {
+    "repo": "greensock/gsap-skills",
+    "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "hash": "42b3d8cab75b8b33b40699e46b65b950ad8f18002426e0cd50437583312d98a9"
+  },
+  "gsap-frameworks": {
+    "repo": "greensock/gsap-skills",
+    "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "hash": "e17ccd749aa16bb998a04ee6e94ef10bda9ec7b6696192afc51ba6946b21083b"
+  },
+  "gsap-performance": {
+    "repo": "greensock/gsap-skills",
+    "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "hash": "0c6e0e2ef201204a29f7c8740f51e407997f2e328061abd7017835889be408b0"
+  },
+  "gsap-plugins": {
+    "repo": "greensock/gsap-skills",
+    "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "hash": "4bf81b20d784f1a5bd5576df7afd0dc97006d14b2e9d4d70e506d9ca09d23afc"
+  },
+  "gsap-react": {
+    "repo": "greensock/gsap-skills",
+    "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "hash": "f7711a8e9fc8c48a1d953d757ac96ea70b9682da5172e88fe1b9e4e570a743f8"
+  },
+  "gsap-scrolltrigger": {
+    "repo": "greensock/gsap-skills",
+    "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "hash": "743cd9d503f7ff578704453d82b346e393c7b504c2433bd688dc5ad5e2b41eb9"
+  },
+  "gsap-timeline": {
+    "repo": "greensock/gsap-skills",
+    "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "hash": "daa0dd8f1b4ea5e856b861173e4b7a18a0a62a10880f25e518499f8c2f1bde05"
+  },
+  "gsap-utils": {
+    "repo": "greensock/gsap-skills",
+    "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "hash": "7be951c57725b1786d4a382ea8fc4d7cee58039ee86782a799f4e4d1f42c0a4c"
+  },
+  "hairline-create": {
+    "repo": "lucasmarkes/hairline",
+    "sha": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
+    "hash": "75f6d0491568a117dcdebc4ea0606d3e68354a333f5685b123461bb40d50e4c0"
+  },
+  "handoff": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "7f80e01253a48cdbf8bfe8de447d57b0eb130f5e7950bb5d5ca30b4b3c7a0fb2"
+  },
+  "hyperframes": {
+    "repo": "heygen-com/hyperframes",
+    "sha": "82adc5a67282213bf4d2d5172f3b420c62ec5a83",
+    "hash": "8be5a1b7a0aabd7f53bfeeddd5bd591efe50ebc5a666392b8ab626291dd12475"
+  },
+  "hyperframes-cli": {
+    "repo": "heygen-com/hyperframes",
+    "sha": "82adc5a67282213bf4d2d5172f3b420c62ec5a83",
+    "hash": "bb813955707046cb7d1d5aa5c4b99f2e7066217e140b4aac0dd27026bfbff224"
+  },
+  "hyperframes-registry": {
+    "repo": "heygen-com/hyperframes",
+    "sha": "82adc5a67282213bf4d2d5172f3b420c62ec5a83",
+    "hash": "2966c5547075424f3120665a2b805504617b91ab54c20c6c2043733c91656fd9"
+  },
+  "icon-design": {
+    "repo": "Jaksenc/icon-design",
+    "sha": "da41f91f2d72e467571eb4332a8c0d113279b795",
+    "hash": "82d2266d5016715511ee6f908b993d57629ed59dc27b29627f0017c8e79ee6f1"
+  },
+  "idea-refine": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "08a79ebe262a4732fbf3b2764fc8b2721435e679d27517a5ef4862ab70d74a67"
+  },
+  "imagegen-frontend-web": {
+    "repo": "Leonxlnx/imagegen-skills",
+    "sha": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+    "hash": "565d2b390a3f3dcc6595cdffbae301c2ec1d4767131243920f794a98208470a8"
+  },
+  "implement": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "0939b49c3a3d5093f7f4eeae5e24a0eca7bd6880995632482ff6de9debc0af99"
+  },
+  "implement-spec": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "dd6366e7c7053dfd64461921efd1bec6ae9c45a09234c421c0a89782a2b86736"
+  },
+  "improve-animations": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "594a6eb9066483d9b059642354f3786f97ebec3353045dcf3578d35c87c2c715"
+  },
+  "improve-codebase-architecture": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "f69858b0f671c10d0f26942f4df089e4c97e0522fdd6881b432418ad14923e5a"
+  },
+  "improve-ui": {
+    "repo": "ibelick/skills",
+    "sha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",
+    "hash": "cc7ee3ef9aeed1d7e86691e218f5a17c8986943d58d54d01ce80c8dfc38c7019"
+  },
+  "incremental-implementation": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "007bce5377d3c2222321fd9e41f0a4e67043634abda9666b1d014bdacf548f55"
+  },
+  "interface-review": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "8dd5fd58961d3e19e83a055bdd122881b243a2a4e12d21dae46920db7bc520af"
+  },
+  "interrupt-ui": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "f7e5094fec83aa2c85878bcd6ab7fb36754e5038a0d0ecd2987bb942e675441a"
+  },
+  "interview-me": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "6b8645d8dfc717899087c333051cc0fcb2ec3cc0bd09d7e0398439b60de68e5a"
+  },
+  "jury": {
+    "repo": "juliobsz/skills",
+    "sha": "9532295aa6e02a84225c5f41dcbe81386e8e1ca6",
+    "hash": "9a06268fc0c88466706a8c50e926ad31711bbbbc967427acc84bfb0daee75f86"
+  },
+  "learn-taste": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "20a1a57b4bcf830e7217823ec78d69cc4ddfff103518128a12a5420a9d0a2008"
+  },
+  "lenis": {
+    "repo": "darkroomengineering/lenis",
+    "sha": "69cddc533a749830b65c654820fb00fec14874b8",
+    "hash": "2cf80ec2a0b682eae8b65d4f79437eecc86ed9f5a0758ad84538bc39232d1c2a"
+  },
+  "livelings": {
+    "repo": "makerjackie/livelings",
+    "sha": "3dfe4e60db5f2c9a2b2446a8863c3fd81c09ca8d",
+    "hash": "e4691fed89ec711cda6ff9debd26b0642a05fd9550e3c1ee75c24eafef9c558e"
+  },
+  "lucian-uxui": {
+    "repo": "Seokwoooo/lucian-uxui",
+    "sha": "36f9a57dac3bee6b74c83a362d51479c3041bde4",
+    "hash": "08e61b8b03d625d8aae30f8ce85257fc97f67378705cb45482d73d517e49821a"
+  },
+  "magic-ui": {
+    "repo": "magicuidesign/magicui",
+    "sha": "28abf27952b76cf21a384055ad0eb501222a5656",
+    "hash": "eff244e4f1ab8fdd51e151b1474181f600629c79e94879b04750f9b7aa60c756"
+  },
+  "map-story-collage": {
+    "repo": "https://bruce-map-animation.pages.dev",
+    "sha": "c26ede5de714f24c202a714f4b23c7a492a86cb587efedfdb4af10ad2ee1f15c",
+    "hash": "c74627116672de47ad419005e354f2d8facedd8609cd4b04efc6c2c37b81d9c3"
+  },
+  "matt-code-review": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "95be61290f2834aa743820fcbefc14c1484e37b7b83a5b981d17464f928d2af7"
+  },
+  "matt-prototype": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "5a3ddb8ab028e7689c12b5081a7b9f4b7e30b788965a33920113602773caacdc"
+  },
+  "media-use": {
+    "repo": "heygen-com/hyperframes",
+    "sha": "82adc5a67282213bf4d2d5172f3b420c62ec5a83",
+    "hash": "5a7518aa0b50a016d829a63ac51021123914021efe7a13c4c77719baa517a1ea"
+  },
+  "mermaid": {
+    "repo": "WH-2099/mermaid-skill",
+    "sha": "6299488caab98568a219e0131baccd36f8be664c",
+    "hash": "2627b58154b108416ed29a09f82402a93456383690a2fd0726b40dcfc4783b73"
+  },
+  "mobile-native": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "6ba7e0d7479945f97eca2ddc115069095518caddbdf540d9a36f564e7788e94f"
+  },
+  "motion-art-direction": {
+    "repo": "iart-ai/motion-skills",
+    "sha": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+    "hash": "7851fbe5657a52f5a8f2fec87fb4a9caa2f50d1a45e5304414e5b9d1343fcc4d"
+  },
+  "motion-assets": {
+    "repo": "Moh4696/open-3d-skills",
+    "sha": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+    "hash": "f712ddd5dcd7db5beddaf1c3a3bb21bc1d44701471260a3914b2d1ea0aac73ee"
+  },
+  "motion-design": {
+    "repo": "LottieFiles/motion-design-skill",
+    "sha": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+    "hash": "3eaf8a8fc48f5087fddfbfd8ae33d55703c57127ed6176ed7d72150af8f0b171"
+  },
+  "nano-banana-parallax": {
+    "repo": "google-gemini/demolab",
+    "sha": "5fea8df7114d443f147665f2c9917889361c1444",
+    "hash": "e8ea0805b7b34c20b93b7f9de1e13a0c7b9f685b4368dadef6c217eccb239320"
+  },
+  "observability-and-instrumentation": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "74e00ebace3d0b86cff2ba468b0a31fe0cc00a27561f1bf8aba48b983b61a08c"
+  },
+  "page-mascot": {
+    "repo": "nilbuild/page-mascot",
+    "sha": "76a44ed9180063bf4852b9dd724b656f4a828ac7",
+    "hash": "938a20531f64a9b1d5582c4c0e8553428938d6828b839b197feee0c8f5a43ca2"
+  },
+  "partner-review-checklist": {
+    "repo": "andreworia/claude-powerpoint-skills",
+    "sha": "45f80c2fab1ea7fc4d78b09b3c7c51d0ab4fc44a",
+    "hash": "891e1a3a43672ee4efc5fc03e4a13901ce90323fbd9669a7cb608972b02b5111"
+  },
+  "performance": {
+    "repo": "addyosmani/web-quality-skills",
+    "sha": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "hash": "4b4b67a7f15d8559c4b54881d09f4c5b0421382a1fe494eb064df384d1ea3d0f"
+  },
+  "performance-optimization": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "2c9d4b23d021aa37bbcd343510609546e425e3c89c49829035322b44c6e62824"
+  },
+  "pick-ui-library": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "74af6c81139ad42b065f3b010772325764bfcef1b924b379613eb8df4fe63b7b"
+  },
+  "pixel2motion": {
+    "repo": "nolangz/pixel2motion",
+    "sha": "79e1304f1e6f8bebcb89ea31ca014c4ff0964d4c",
+    "hash": "dce0be62339a34eeec76b45aa8ca6772ab83942cf3325c805d7a80af5d038fed"
+  },
+  "pixijs": {
+    "repo": "pixijs/pixijs",
+    "sha": "faa85b9db4656c4cfcca7ad21a2d0049b18ff85b",
+    "hash": "4152bb5c562e85b1255b81963728ae36ed2a1e725e98fa782d202224dfe9465c"
+  },
+  "planning-and-task-breakdown": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "b06ce7320be6ee4a520d2b053078795831456cd6e25fb7c9bac857fca80e9c41"
+  },
+  "playwright-cli": {
+    "repo": "microsoft/playwright-cli",
+    "sha": "e21cc1fbaaff0f57dedc4e1a07f174978f729403",
+    "hash": "a263e9f925adaeb01e06503b9ad0ba883df6c2669ab9c385b9506fdb446c0074"
+  },
+  "pptx": {
+    "repo": "anthropics/skills",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "hash": "d5c5c8a950aa70980034edf5e04079eba8ce2f260faa7cd9a648659ec730c412"
+  },
+  "pr": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "8708d3e1f6b2cafdd112092f299e5f07787f7b7364bc7a9fdb0bbc0bab0cc95d"
+  },
+  "pricing-page": {
+    "repo": "MengTo/Skills",
+    "sha": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+    "hash": "231707561f0bdc70d04fc3684c3fd6370e472e9c7d1a5fc22703cfffc6bea540"
+  },
+  "product-marketing": {
+    "repo": "coreyhaines31/marketingskills",
+    "sha": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "hash": "0aaee5e710426660ac64daff51b312f66588b60a118b05d9db79b72e69b55406"
+  },
+  "product-proof-saas": {
+    "repo": "MengTo/Skills",
+    "sha": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+    "hash": "400b3cf53d0a3517912965f82226387aa832c35d1ae7e215a980ac26898d26ae"
+  },
+  "remove-animations": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "273e43983a2e02e6a3528566c1f1d4470885d33cafa66e8d6b33bbe9aefb7a88"
+  },
+  "repo-launch-video": {
+    "repo": "iart-ai/motion-skills",
+    "sha": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+    "hash": "371b7c8fa5fcc50c1e46b61005caad6e9fcc3d62457aa2f34514aecc09e273df"
+  },
+  "research": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "00ae9e215e215b71992cf6fdd77e7f97935f25c847e8117bee35c53af5158449"
+  },
+  "research-visuals": {
+    "repo": "google-gemini/demolab",
+    "sha": "5fea8df7114d443f147665f2c9917889361c1444",
+    "hash": "4c202813dd410646856f8f013dc1c1fdcf191e66b8336a68f30dfbe452616837"
+  },
+  "retro": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "1f9156fefef73ddbc966a76947a1b8c1cd29737d7fcada67a738429066966cc1"
+  },
+  "revealjs": {
+    "repo": "ryanbbrown/revealjs-skill",
+    "sha": "d0ccd344c4aaf9f045e5a15be6a2ab67b595796f",
+    "hash": "4db2f17c0e40c728051d7f85190cdba89f7b93eca2d64593b88ac32dd5f8b72e"
+  },
+  "review-animations": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "d1a6c1097c187a5ebe9de6e61f79c2e250b378581b5523d9dc10461eda0e3b3b"
+  },
+  "rive": {
+    "repo": "uianimation/rive-skill",
+    "sha": "a1f8a1cb2f45c3352cb9c6ce5a2c7d076cdcfd04",
+    "hash": "daed8437d442fa704e891d655414a3513e4fcb1df09421a771fafbdbd0fa5d20"
+  },
+  "rossark-motion-skill": {
+    "repo": "rossark0/rossark-motion-skill",
+    "sha": "a64ec1782915f14fd8c31ee08df1d2574d81b0d1",
+    "hash": "8e69230176c89fb875cd59c359089b988022bcfc3438910f799aedf2dde317b5"
+  },
+  "screenplay": {
+    "repo": "gmpetrov/agent-screenplay",
+    "sha": "d3446197df115d699171ebcaf190e4884c878509",
+    "hash": "67037155c93771bd9c7f20d906669d131392b7ca346624a533645adbe4c76ae4"
+  },
+  "scroll-audit": {
+    "repo": "MustBeSimo/web-design-studio",
+    "sha": "e967ba4467e09164f3c89ce9568606fd0013c628",
+    "hash": "187d4475408e8a753039a435346eb59971c0feedca96339702030c5b82ce14c7"
+  },
+  "scroll-craft": {
+    "repo": "nateherkai/scroll-craft",
+    "sha": "75d81f74e83692add18cd7a8a8e078b8a887a579",
+    "hash": "c4b9238db538e799f5331ea00b67abbdee0adba8b6cd66e98c1324409ce5ba03"
+  },
+  "scroll-film": {
+    "repo": "Moh4696/open-3d-skills",
+    "sha": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+    "hash": "12ed7fd613f6966651aae4d75836b563c381bd6c73cb27b7ed0651496d69b160"
+  },
+  "scroll-scrubbed-visual-sequence": {
+    "repo": "MengTo/Skills",
+    "sha": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+    "hash": "0563bf7708fa8b3e4023d0f1780ad4f039869b27326460d249299e9f1db7148a"
+  },
+  "scrolltide-ai-studio": {
+    "repo": "scrolltide/ai-studio-skill",
+    "sha": "c8f31ea93ee21ffc1531f7acdcc9a76d9775f062",
+    "hash": "83cccd9ae2e28e3071cef683f7677f4c30b3293ab897db0fdec84158fb7780bf"
+  },
+  "scrolltide-components": {
+    "repo": "scrolltide/components-skill",
+    "sha": "2f869bedb5f65d50bbc3a8a0c1e3c846d62d374a",
+    "hash": "0f4d57d8f5267acc16c91fa05444a07fde5f910393b0cab590dd811de1a73649"
+  },
+  "scrolltide-sections": {
+    "repo": "scrolltide/sections-skill",
+    "sha": "aad6d8242b7fcd55111b873f2da633fb1e22e963",
+    "hash": "f451a6bf38d48689b0cae81469c8fbe2519a42e08f0bc97e90667cfdf6c0ff38"
+  },
+  "scrolltide-shaders": {
+    "repo": "scrolltide/shaders-skill",
+    "sha": "280da4d1104a91252ff415392dee71a803902a9b",
+    "hash": "2a978ee416912f527517981ddb8bc7302be6d874acf7c7729c5bbdbd07efc259"
+  },
+  "scrolltide-ui": {
+    "repo": "scrolltide/ui-skill",
+    "sha": "84913d3588eab8b04edaa9c920f1ef6587aa7403",
+    "hash": "e2894c8e1417ce6a240b49a5f33e33d68108948539a8b89943c01254054e24c1"
+  },
+  "security-and-hardening": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "eaacbd5bf1485d795d7fa55674849f02123b51458b1afb7634e66794fb742c7a"
+  },
+  "seedance-prompt-en": {
+    "repo": "dexhunter/seedance2-skill",
+    "sha": "516284d5bab58361bfdfed3cc96cee3e837d4c44",
+    "hash": "73cd260a2fb24f9cfd22acb7c1034cba6c8933b0a12f7591c8ba357afb0f38b0"
+  },
+  "seo": {
+    "repo": "addyosmani/web-quality-skills",
+    "sha": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "hash": "15d0684e8f07f9e326dceb1549972c3c595bf98d48b9d45c0c9d6a30bb8db9d3"
+  },
+  "setup-matt-pocock-skills": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "5608f7d8776443524f5277a38e58a79b1ec2abff3e7c4ddbb9a9a6b2dfe77d51"
+  },
+  "shadcn": {
+    "repo": "shadcn-ui/ui",
+    "sha": "b37b8de86abf8da35698ac8a0249118959330ed6",
+    "hash": "fa6603160778720fe2f288f33edda0c32382777b3091d9f50bacf59779469658"
+  },
+  "shipping-and-launch": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "51dcdd21dd30cd8869b65655e6b7ca6dae6682e446e36b1d29ddede9bec31dbc"
+  },
+  "shortfilm-prompt": {
+    "repo": "jnMetaCode/ai-shortfilm-prompts",
+    "sha": "0a4f5cf102fb5cc8e9d34bb427671b49eb8bdfe3",
+    "hash": "eddef5fd5beabe9a589193181f72de25db3b797e451067762142d03f5233213c"
+  },
+  "site-architecture": {
+    "repo": "coreyhaines31/marketingskills",
+    "sha": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "hash": "57e7efcf88eebe9b23023f6e647ed436cf34de3b3c2026fe1aa491f4fe6076b7"
+  },
+  "site-check": {
+    "repo": "Moh4696/open-3d-skills",
+    "sha": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+    "hash": "33b8fb25406f4550c22c2e9e413d5cc32cfe1a81a4f29f85e4a0b4c60a61f890"
+  },
+  "skill-creator": {
+    "repo": "anthropics/skills",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "hash": "412558e2d4103a965f8bd319273797a4787f1d4635c2b16f1df0d77d7e0680f4"
+  },
+  "slidev": {
+    "repo": "slidevjs/slidev",
+    "sha": "d6246eaf5087668cffa4756c9efa723a64fe4e96",
+    "hash": "800428eb2f4996de2ee5c3323b078300986d6c13e6f8e80f45a1aa842a7e741b"
+  },
+  "sound-effects": {
+    "repo": "Barty-Bart/motion-graphics",
+    "sha": "3d83d987d658601d8a1269eb691622bdcd427335",
+    "hash": "fdeb92c2619b6abc8e27b13158c240f6f08b60c2349c7770efcea0bc868fee48"
+  },
+  "source-driven-development": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "83d9fb7f310e385bf221e49bdf07ad80d0e2c9d1b15803111d58185d3b9fb362"
+  },
+  "spec-driven-development": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "408bd7c0fbe187087d77adef58edc534c5f2e60193dcbdedafd968e0d22d2226"
+  },
+  "spline": {
+    "repo": "splinetool/spline-skills",
+    "sha": "4c521027684843e28457a07e5181af8252017d9b",
+    "hash": "f7d67f826ff99c650dfbbb87e1fb49b5e6213b7852787d6390b496c3ede27aea"
+  },
+  "state-machine": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "6498838a6c8001d2ae547ceb066d4662f0a440fe6bfffe8ae46f4c5f3c3ec2c5"
+  },
+  "tactile-design": {
+    "repo": "kosta4a/tactile-design",
+    "sha": "30495a2db7cb59a72bacea106118ffeab7af00d9",
+    "hash": "8d3404b3e8a65ebc3bdbacdd634994cea4933ffd234edb3bfed9ce5b8809c915"
+  },
+  "tailwind-design-system": {
+    "repo": "wshobson/agents",
+    "sha": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+    "hash": "e53e1c27ef86b49358148800df135a48bf31347595e1563eb715a8ae78a5f41d"
+  },
+  "tdd": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "f507ef07d2651f5456e8cca10fa146d973b3bd2087d2fa4e9c90389aee9ffe2e"
+  },
+  "teach": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "d853e277cccf3418039e19116038824b1bb42548c0414687e9f51df55648c8e5"
+  },
+  "technical-video-script": {
+    "repo": "samber/developer-relations-skills",
+    "sha": "2b1c9c90204bf3feafff44060962861984aa8a9a",
+    "hash": "db7402846bcf4e27f910208de13e5007a6a550fef86141cd40982ef07cd08d1d"
+  },
+  "test-driven-development": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "e75c4d7fbbfaa1cab95220af6ea85ea01e6589a79cdb48e9ad9cb1541dcf9e71"
+  },
+  "threejs-asset-pipeline": {
+    "repo": "CloudAI-X/threejs-skills",
+    "sha": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+    "hash": "2f79789c311c37f97f3ec8b405ce701e3a99775857f88b4e0c6e9cc4fce12675"
+  },
+  "threejs-fundamentals": {
+    "repo": "CloudAI-X/threejs-skills",
+    "sha": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+    "hash": "bcaea8b50a736bec1fc7870e97ae2b3554233a9f7fba0632d44c1125a0caabeb"
+  },
+  "threejs-loaders": {
+    "repo": "CloudAI-X/threejs-skills",
+    "sha": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+    "hash": "9a13108f4d97d19225fb3a266ad97c56445c151a764c323174970335730ddea3"
+  },
+  "threejs-performance": {
+    "repo": "CloudAI-X/threejs-skills",
+    "sha": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+    "hash": "9069dd3a5750043016281c064a3edf19a19da7b5896b9e21896333e1c84aee5a"
+  },
+  "threejs-react-three-fiber": {
+    "repo": "CloudAI-X/threejs-skills",
+    "sha": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+    "hash": "f62858e4583a5ddf024de5928a65190e678425b0eb16049bfae9c0e24a362874"
+  },
+  "threejs-scene": {
+    "repo": "Moh4696/open-3d-skills",
+    "sha": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+    "hash": "84bf2804a7b797a8ed11275aa3717b792092c28ea90697670a26f5de2947ab5c"
+  },
+  "threejs-shaders": {
+    "repo": "CloudAI-X/threejs-skills",
+    "sha": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+    "hash": "955dc31b7f1d7707d7028640406f34c7ced20027c527a9e2d3511fce5bab90ca"
+  },
+  "to-questionnaire": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "0226d4b3053d6c7dc75600fba448d864753750061e0482ecc155e9aac9b71dd0"
+  },
+  "to-spec": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "e24468829b664958365e4eecfa99994b6482d090de4fadc30e1b158438788300"
+  },
+  "to-tickets": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "90892452ced722f53dbc5069dcc9a6e67181e30e6dbe334a0fe09608429bcf12"
+  },
+  "triage": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "010e51bc4f0a6d9871e6486f77b340eca317c50ef58dec6cd81302cdf02af059"
+  },
+  "tufte-data-viz": {
+    "repo": "caylent/tufte-data-viz",
+    "sha": "080e2fabec52346b8d7aaa47723a55daa0738447",
+    "hash": "2c9f427759f2f8b60c658de2aca17e7996eb2e7400fab0d56ddfd4f2d598b23d"
+  },
+  "ui-research": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "958f436641ed91e40794bc2b80fa939accd9e500256d5144b54c8cf08045c682"
+  },
+  "unslop": {
+    "repo": "heydamir/unslop",
+    "sha": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
+    "hash": "624433b693c2e3edf219c711f713c3b96b92a0186e3d3b01aeb0f4b08c91dd58"
+  },
+  "using-agent-skills": {
+    "repo": "addyosmani/agent-skills",
+    "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "hash": "855981d98a1d36af9364a0c3621a9c9024d9cc500d104bd345a43449e057c41f"
+  },
+  "vercel-composition-patterns": {
+    "repo": "vercel-labs/agent-skills",
+    "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "hash": "696ccf2041f1086de5f0f3d0549e05260f2893dcc9edbdc0a9dacdd13607b2f4"
+  },
+  "vercel-react-best-practices": {
+    "repo": "vercel-labs/agent-skills",
+    "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "hash": "f1483bb162655d230068500396ae564963ac2d78173cfed5b00dcd8141581fa2"
+  },
+  "vercel-react-view-transitions": {
+    "repo": "vercel-labs/agent-skills",
+    "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "hash": "ed1292fb024b2ecb534e5f7e842e7299f43770c9189f116bdfe2c48bed489136"
+  },
+  "video-use": {
+    "repo": "browser-use/video-use",
+    "sha": "43cfc566833548093455c9d4a46bd69913b7e552",
+    "hash": "13a46bff57fdeac64261b564ac80a7612287935a431705195f72090cea160e05"
+  },
+  "viewport-audit": {
+    "repo": "jakubkrehel/skills",
+    "sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+    "hash": "d06832e8a5f3022977f364c0f23f0c17b9e2a602039deee90d2ea44c2ae672a2"
+  },
+  "visual-explainer": {
+    "repo": "nicobailon/visual-explainer",
+    "sha": "916b21212eac7ed002d00ef5dd12695099775521",
+    "hash": "e1a931f235c402580a7f9dbc38d87d60c892adba7459d6e234a4e335ba2bd449"
+  },
+  "vox-director": {
+    "repo": "Alisa0808/vox-director",
+    "sha": "6a85a7c341610442a6a5b1885e6e0217ab82a11f",
+    "hash": "4b6e057bc5b5c202694db4c6050743ccb9b394c46e507d1016bcb2cb82a2a18c"
+  },
+  "wait-what": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "87054da53fd41fb5ddbb3ebd3ddab2f46c42dc2e0f315f7fdd16a59951b912c8"
+  },
+  "walk-in": {
+    "repo": "Motionsites-AI/walk-in-skill",
+    "sha": "cdcd866c39ad67a355111676749e5c214ade4f90",
+    "hash": "a9633ebcaddb1b991e1199c111747f33f4f36cb9876ecef769200a5aeff22c19"
+  },
+  "wayfinder": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "439f5b2c699d501d5c168bb90f2ab06656a3720a093478dcdc3a62329c63e21f"
+  },
+  "web-quality-audit": {
+    "repo": "addyosmani/web-quality-skills",
+    "sha": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "hash": "18a6908d7134674d1c268bac6cb8839a8b2d92b1a251971509facb6fa7d90064"
+  },
+  "webapp-testing": {
+    "repo": "anthropics/skills",
+    "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "hash": "3ded4688bd2037c39fe7f604a7e0ae8abac53fd95861e6b3c829baad25b29482"
+  },
+  "wizard": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "50a370d12b2db2bbbb21fc95f9868a0fdfbc2aa9f695e87bc7fae2dfb7946c93"
+  },
+  "write-swift": {
+    "repo": "emilkowalski/skills",
+    "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "hash": "2e59a1ad71543058ab10084b7069895a2c3149bf51e86f5bd3f7f69f249201a2"
+  },
+  "writing-for-agents": {
+    "repo": "mattpocock/skills",
+    "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "hash": "7351182b225f3d55d909db8f2ec773111d412240c169d1da0c7b5dcde27145a0"
+  }
+}
