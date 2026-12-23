@@ -14,6 +14,7 @@ This is a collection for personal development use. Almost everything in it was m
 | [`skills/`](skills) | How to do a job, by author |
 | [`mcps/`](mcps/README.md) | 7 MCP servers: tools for the agent, such as Blender and Chrome, with setup for each agent |
 | [`references/`](references/README.md) | 39 libraries, apps and prompt collections, by topic |
+| [`site/`](site/index.html) | The web page: every skill as a 3D toy, with search. Open `site/index.html` in a browser |
 | [`docs/`](docs/README.md) | Which skill when, and how it works |
 
 ## Install on any computer

@@ -13,5 +13,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - **An installable client, `agent-skills`,** with `setup`, `add` and `update` for Claude Code, Codex, Cursor, Gemini CLI and Copilot.
 - **`mcps/` and `references/`**, with an `mcp` command that adds a server to one project.
 - **Three skills of our own.** `pick-skill`, `state-driven-mascot`, `reviews-section`.
+- **A web page in `site/`**, built from the catalog.
 - **A licence.** MIT for the files made here. Skills keep their authors' licences.
 - **A Claude Code plugin manifest**, one plugin per pack.
