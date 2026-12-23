@@ -19,8 +19,8 @@
   const small = VW() < 832;
   gl.setPixelRatio(Math.min(devicePixelRatio, small ? 1.6 : 1.75));
   gl.toneMapping = T.NeutralToneMapping;
-  gl.toneMappingExposure = 1.05;
-  gl.shadowMap.enabled = !small;
+  gl.toneMappingExposure = 1.12;
+  gl.shadowMap.enabled = true;
   gl.shadowMap.type = T.PCFShadowMap;
   const scene = new T.Scene(),
     camera = new T.PerspectiveCamera(30, 1, 1, 90),
@@ -34,11 +34,16 @@
   const sun = new T.DirectionalLight('#fff6e8', 2.1);
   sun.position.set(-7, 13, 16);
   sun.castShadow = true;
-  sun.shadow.mapSize.set(2048, 2048);
-  sun.shadow.radius = 5;
+  sun.shadow.mapSize.setScalar(small ? 1024 : 2048);
+  sun.shadow.radius = small ? 4 : 7;
   sun.shadow.bias = -0.0006;
   sun.shadow.normalBias = 0.03;
   scene.add(sun);
+  // The wall the toys throw their shadows on. It moves closer when they are tidy.
+  const wall = new T.Mesh(new T.PlaneGeometry(120, 80), new T.ShadowMaterial({ color: '#17124f', opacity: 0.2 }));
+  wall.receiveShadow = true;
+  wall.position.z = -8;
+  scene.add(wall);
 
   // --- shapes: one per category ---------------------------------------------
   const css = getComputedStyle(document.documentElement);
@@ -114,6 +119,17 @@
   };
   const gloss = new T.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.3, clearcoat: 0.9, clearcoatRoughness: 0.16 });
 
+  const metal = new T.MeshPhysicalMaterial({
+    vertexColors: true,
+    metalness: 0.55,
+    roughness: 0.16,
+    clearcoat: 1,
+    clearcoatRoughness: 0.08,
+    envMapIntensity: 2.1,
+    iridescence: 0.5,
+    iridescenceIOR: 1.5,
+  });
+
   let seed = 7;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const order = App.packOrder,
@@ -127,27 +143,69 @@
     who: s[2],
     use: s[3],
     url: s[4],
+    core: s[5],
+    loose: 0,
+    whirl: 0,
     lag: rnd(),
     spin: 0.12 + rnd() * 0.3,
     axis: new T.Vector3(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).normalize(),
     turn: rnd() * 6.3,
     bob: rnd() * 6.3,
-    p: new T.Vector3((rnd() - 0.5) * 4, -14 - rnd() * 8, (rnd() - 0.5) * 6),
-    v: new T.Vector3(),
+    p: new T.Vector3(0, 0, -6),
+    v: new T.Vector3((rnd() - 0.5) * 90, (rnd() - 0.5) * 60, rnd() * 20),
     s: 0,
     grow: 1,
     q: new T.Quaternion(),
     big: 0.9 + rnd() * 0.75,
   }));
-  const meshes = {};
-  for (const p of order) {
-    const mine = toys.filter((t) => t.pack === p),
-      m = new T.InstancedMesh(shapes[p](hue(p)), gloss, mine.length);
-    mine.forEach((t, k) => ((t.mesh = m), (t.k = k)));
-    m.castShadow = m.receiveShadow = true;
-    m.frustumCulled = false;
-    m.instanceMatrix.setUsage(T.DynamicDrawUsage);
-    scene.add((meshes[p] = m));
+  // Two meshes per category: glossy, and metal for the recommended skills
+  const meshes = [];
+  for (const p of order)
+    for (const core of [0, 1]) {
+      const mine = toys.filter((t) => t.pack === p && t.core === core);
+      if (!mine.length) continue;
+      const m = new T.InstancedMesh(shapes[p](hue(p)), core ? metal : gloss, mine.length);
+      mine.forEach((t, k) => ((t.mesh = m), (t.k = k)));
+      m.castShadow = m.receiveShadow = true;
+      m.frustumCulled = false;
+      m.instanceMatrix.setUsage(T.DynamicDrawUsage);
+      scene.add(m);
+      meshes.push(m);
+    }
+  const tilt = {
+    engineering: [0.35, 0.3, 0.2],
+    ui: [0.2, -0.25, 0.25],
+    motion: [0.35, 0, -0.35],
+    sites: [0.12, -0.4, 0.08],
+    'three-d': [0.6, 0.75, 0],
+    mascots: [0, 0, 0],
+    video: [0.1, -0.4, 0],
+    decks: [0.15, -0.45, 0.05],
+  };
+  // Photograph each toy once, for the list and the tiles further down the page
+  {
+    const studio = new T.Scene(),
+      lens = new T.PerspectiveCamera(24, 1, 1, 20),
+      key = new T.DirectionalLight('#fff6e8', 2.2);
+    studio.environment = scene.environment;
+    studio.environmentIntensity = 0.8;
+    key.position.set(-3, 5, 6);
+    studio.add(key);
+    lens.position.z = 3.5;
+    const ratio = gl.getPixelRatio();
+    gl.setPixelRatio(1);
+    gl.setSize(320, 320, false);
+    for (const p of order)
+      for (const core of [0, 1]) {
+        const m = new T.Mesh(shapes[p](hue(p)), core ? metal : gloss);
+        m.rotation.set(tilt[p][0], tilt[p][1], tilt[p][2]);
+        studio.add(m);
+        gl.render(studio, lens);
+        document.documentElement.style.setProperty(`--pic-${p}-${core}`, `url(${canvas.toDataURL('image/png')})`);
+        studio.remove(m);
+        m.geometry.dispose();
+      }
+    gl.setPixelRatio(ratio);
   }
 
   // --- formations: where every toy sits, as [x, y, z, size, tidy] ------------
@@ -189,7 +247,7 @@
     // Eight sorted discs
     const cols = tall ? 2 : 4,
       rows = 8 / cols,
-      top = box('.stage h2').bottom / innerHeight + (tall ? 0.03 : 0.045),
+      top = box('.hint').bottom / innerHeight + (tall ? 0.03 : 0.045),
       cw = (W * (tall ? 0.96 : 0.92)) / cols,
       ch = (H * (0.97 - top)) / rows;
     const R = Math.min(cw * 0.42, (ch - (tall ? 0.9 : 1.75)) / 2),
@@ -256,6 +314,17 @@
       const [x, y, z] = pts[(t.i * 97) % pts.length];
       return [ox + x * u, oy + y * u, z, u * 1.15, 0.8];
     });
+    // The pile at the end
+    const chunk = tall ? 0.95 : 1.5,
+      across = Math.floor((W * 1.12) / (chunk * 0.74)),
+      high = new Array(across * 2).fill(0);
+    F.end = toys.map((t) => {
+      const c = (((t.i * 97) % toys.length) * 37) % high.length,
+        x = ((c % across) / (across - 1) - 0.5) * W * 1.1,
+        row = high[c]++,
+        back = c >= across;
+      return [x + (row % 2 ? 0.3 : -0.1) * chunk, -H / 2 + (row + 0.42) * chunk * 0.7 + (back ? 0.5 : 0), back ? -1.4 : 0.6 - row * 0.2, chunk * (0.85 + t.lag * 0.3), 0, 1];
+    });
     ring();
   }
   // The chosen skills in the middle, all the others in orbit around them
@@ -284,11 +353,16 @@
       }),
     );
   }
-  App.onJob = ring;
+  App.onJob = () => {
+    ring();
+    const [, make, check] = App.jobs[App.job];
+    for (const t of toys) if (make.includes(t.name) || t.name === check) t.whirl = 1;
+  };
 
   // --- scroll ----------------------------------------------------------------
   const scenes = [...document.querySelectorAll('[data-form]')],
-    grounds = { hero: '#b4bcff', packs: '#c2f2de', jobs: '#ffc9e0', authors: '#ffe89c', setup: '#b4bcff' };
+    grounds = { hero: '#b4bcff', packs: '#c2f2de', jobs: '#ffc9e0', authors: '#ffe89c', setup: '#b4bcff', end: '#ffd9a8' },
+    walls = { hero: -7.5, packs: -0.8, jobs: -6.5, authors: -0.8, setup: -1.6, end: -3 };
   const tint = Object.fromEntries(Object.entries(grounds).map(([k, v]) => [k, new T.Color(v)])),
     mix = new T.Color();
   let stops = [],
@@ -327,11 +401,11 @@
         f = Math.min(1, e);
       }
     }
-    drop = (Math.max(0, y - stops.at(-1).start) / innerHeight) * H;
+    drop = (Math.max(0, y - stops.find((s) => s.name === 'setup').start) / innerHeight) * H;
     const sheet = $('#skills').getBoundingClientRect(),
       ink = $('#mcp').getBoundingClientRect(),
-      foot = $('footer').getBoundingClientRect();
-    asleep = (sheet.top <= 0 && ink.bottom >= innerHeight) || foot.top <= 0;
+      foot = $('#thanks').getBoundingClientRect();
+    asleep = (sheet.top <= 0 && ink.bottom >= innerHeight) || (foot.top <= 0 && foot.bottom >= innerHeight);
     mix.copy(tint[from]).lerp(tint[to], f);
     document.documentElement.style.setProperty('--ground', `#${mix.getHexString()}`);
     for (const s of scenes) {
@@ -356,35 +430,79 @@
     (e) => {
       if (e.pointerType === 'touch') return;
       Object.assign(mouse, { on: true, sx: e.clientX, sy: e.clientY, x: (e.clientX / VW() - 0.5) * W, y: (0.5 - e.clientY / innerHeight) * H });
-      free = !e.target.closest('a,button,input,code,.sheet,.ink,footer,.bar');
+      free = !e.target.closest('a,button,input,code,.sheet,.ink,.blue,.bar');
     },
     { passive: true },
   );
   document.documentElement.addEventListener('pointerleave', () => {
     mouse.on = false;
   });
-  addEventListener('click', (e) => {
-    if (hot && hot.url && !e.target.closest('a,button,input,code') && !String(getSelection())) open(hot.url, '_blank', 'noopener');
+  const busy = (e) => !free || e.target.closest('a,button,input,code,label');
+  let held = null,
+    moved = 0;
+  addEventListener('pointerdown', (e) => {
+    if (e.pointerType === 'touch' || e.button || busy(e)) return;
+    moved = 0;
+    if (hot) {
+      held = hot;
+      e.preventDefault();
+    }
   });
+  addEventListener(
+    'pointermove',
+    (e) => {
+      moved += Math.abs(e.movementX) + Math.abs(e.movementY);
+    },
+    { passive: true },
+  );
+  addEventListener('pointerup', () => {
+    if (held && moved > 8) held.loose = 1;
+    held = null;
+  });
+  addEventListener('click', (e) => {
+    if (busy(e) || moved > 8 || String(getSelection())) return;
+    if (hot) {
+      if (hot.url) open(hot.url, '_blank', 'noopener');
+    } else if (!asleep && !calm) blast(mouse.x, mouse.y);
+  });
+  // Click on nothing, and everything nearby jumps
+  function blast(x, y) {
+    for (const t of toys) {
+      const q = DIST / (DIST - t.p.z),
+        dx = t.p.x - x / q,
+        dy = t.p.y - y / q,
+        d = Math.hypot(dx, dy) || 0.1;
+      if (d > 9) continue;
+      const hit = (1 - d / 9) * 34;
+      t.v.x += (dx / d) * hit;
+      t.v.y += (dy / d) * hit + 4;
+      t.v.z += hit * 0.35;
+      t.loose = Math.max(t.loose, 0.75 * (1 - d / 9) + 0.15);
+      t.whirl = 1;
+    }
+  }
+  const seen = new T.Vector3();
   function hover() {
     let best = null,
       near = 1e9;
-    if (mouse.on && free && !asleep)
+    if (held) best = held;
+    else if (mouse.on && free && !asleep)
       for (const t of toys) {
-        const q = DIST / (DIST - t.p.z),
-          d = Math.hypot(t.p.x * q - mouse.x, t.p.y * q - mouse.y),
+        const q = DIST / (DIST - t.p.z);
+        seen.copy(t.p).project(camera);
+        const d = Math.hypot((seen.x * W) / 2 - mouse.x, (seen.y * H) / 2 - mouse.y),
           r = t.s * q * 0.6;
         if (d < r && d - t.p.z * 0.1 < near) ((near = d - t.p.z * 0.1), (best = t));
       }
     if (best !== hot) {
       hot = best;
       tip.hidden = !hot;
-      document.body.style.cursor = hot && hot.url ? 'pointer' : '';
+      document.body.style.cursor = hot ? 'grab' : '';
       if (hot)
         tip.replaceChildren(
           App.el('b', { textContent: hot.name }),
           `${hot.use}. `,
-          App.el('small', { textContent: hot.url ? `By ${D.authors[hot.who][0]}` : 'Made for this collection' }),
+          App.el('small', { textContent: `${hot.url ? `By ${D.authors[hot.who][0]}` : 'Made for this collection'}${hot.core ? '. Recommended' : ''}` }),
         );
     }
     if (hot) tip.style.transform = `translate(${Math.min(mouse.sx + 18, VW() - tip.offsetWidth - 12)}px,${Math.min(mouse.sy + 18, innerHeight - tip.offsetHeight - 12)}px)`;
@@ -394,32 +512,24 @@
   const o = new T.Object3D(),
     qa = new T.Quaternion(),
     qb = new T.Quaternion(),
+    up = new T.Vector3(0, 1, 0),
     eu = new T.Euler(),
     A = [],
     B = [];
-  const tilt = {
-    engineering: [0.35, 0.3, 0.2],
-    ui: [0.2, -0.25, 0.25],
-    motion: [0.35, 0, -0.35],
-    sites: [0.12, -0.4, 0.08],
-    'three-d': [0.6, 0.75, 0],
-    mascots: [0, 0, 0],
-    video: [0.1, -0.4, 0],
-    decks: [0.15, -0.45, 0.05],
-  };
   const at = (name, t, now, out) => {
     const g = F[name][t.i];
     if (Array.isArray(g)) {
-      for (let k = 0; k < 5; k++) out[k] = g[k];
+      for (let k = 0; k < 6; k++) out[k] = g[k] || 0;
     } else {
       const a = g.a + now * 0.09;
       out[0] = g.cx + Math.cos(a) * g.r;
       out[1] = g.cy + Math.sin(a) * g.r;
       out[2] = g.z;
       out[3] = g.s;
-      out[4] = 0;
+      out[4] = out[5] = 0;
     }
-    if (name === 'setup' && tall) out[1] += drop;
+    if (name === 'setup' && to === 'end') out[1] += H * 1.5;
+    else if (name === 'setup' && tall) out[1] += drop;
     if (name === 'hero') {
       out[0] += Math.sin(now * 0.35 + t.bob) * 0.22;
       out[1] += Math.cos(now * 0.43 + t.bob * 2) * 0.28;
@@ -451,6 +561,13 @@
       if (hot) hover();
       return;
     }
+    // The camera leans with the pointer, which is what makes the depth visible
+    const ease = 1 - Math.exp(-gone * 4);
+    camera.position.x += ((mouse.on && !calm ? (mouse.x / W) * 5 : 0) - camera.position.x) * ease;
+    camera.position.y += ((mouse.on && !calm ? (mouse.y / H) * 3 : 0) - camera.position.y) * ease;
+    camera.lookAt(0, 0, 0);
+    camera.updateMatrixWorld();
+    wall.position.z = walls[from] + (walls[to] - walls[from]) * f;
     hover();
     for (const t of toys) {
       const a = at(from, t, now, A),
@@ -458,22 +575,43 @@
       let e = Math.min(1, Math.max(0, f * 1.7 - t.lag * 0.7));
       e = e * e * (3 - 2 * e);
       const arc = Math.sin(e * Math.PI) * 3 * (t.lag - 0.3);
-      const x = a[0] + (b[0] - a[0]) * e,
-        y = a[1] + (b[1] - a[1]) * e,
+      const swirl = calm || to === 'end' ? 0 : Math.sin(e * Math.PI) * (0.35 + t.lag * 0.9),
+        sin = Math.sin(swirl),
+        cos = Math.cos(swirl),
+        x0 = a[0] + (b[0] - a[0]) * e,
+        y0 = a[1] + (b[1] - a[1]) * e;
+      const x = x0 * cos - y0 * sin,
+        y = x0 * sin + y0 * cos,
         z = a[2] + (b[2] - a[2]) * e + arc,
         s = a[3] + (b[3] - a[3]) * e,
-        tidy = a[4] + (b[4] - a[4]) * e;
+        tidy = a[4] + (b[4] - a[4]) * e,
+        rest = a[5] + (b[5] - a[5]) * e;
       if (calm) {
         t.p.set(x, y, z);
         t.s = s;
       } else {
-        const k = 46 + t.lag * 34,
-          damp = Math.exp(-dt * 9.5);
+        const hold = t === held,
+          k = (46 + t.lag * 34) * (1 - Math.min(1, t.loose * 1.6)) ** 2,
+          damp = Math.exp(-dt * (9.5 - 9 * Math.min(1, t.loose * 1.6)));
+        t.loose = Math.max(0, t.loose - gone * 0.55);
         for (let n = 0; n < parts; n++) {
+          if (hold) {
+            const q = DIST / (DIST - 5);
+            t.v.set((mouse.x / q - t.p.x) * 16, (mouse.y / q - t.p.y) * 16, (5 - t.p.z) * 10);
+            t.p.addScaledVector(t.v, dt);
+            continue;
+          }
+          if (t.loose > 0.3) {
+            // thrown: it falls, and bounces off the edges of the window
+            t.v.y -= 26 * dt;
+            const q = DIST / (DIST - t.p.z);
+            if (t.p.y * q < -H / 2 + 0.5 && t.v.y < 0) t.v.y *= -0.62;
+            if (Math.abs(t.p.x * q) > W / 2 - 0.5 && t.v.x * t.p.x > 0) t.v.x *= -0.7;
+          }
           t.v.x += (x - t.p.x) * k * dt;
           t.v.y += (y - t.p.y) * k * dt;
           t.v.z += (z - t.p.z) * k * dt;
-          if (mouse.on && t !== hot) {
+          if (mouse.on && t !== hot && !t.loose) {
             const q = DIST / (DIST - t.p.z),
               dx = t.p.x - mouse.x / q,
               dy = t.p.y - mouse.y / q,
@@ -491,7 +629,10 @@
         t.s += (s - t.s) * (1 - Math.exp(-gone * 7));
       }
       t.grow += ((t === hot ? (tidy > 0.5 && s < 1 ? 1.9 : 1.25) : 1) - t.grow) * (1 - Math.exp(-gone * 14));
+      t.whirl = Math.max(0, t.whirl - gone * 1.1);
+      if (App.lit === t.pack) t.grow += (1.35 - t.grow) * (1 - Math.exp(-gone * 12));
       qa.setFromAxisAngle(t.axis, t.turn + now * t.spin * 2);
+      if (rest) qa.slerp(qb.setFromAxisAngle(t.axis, t.turn), rest);
       const w = tilt[t.pack];
       if (t.pack === 'mascots') {
         // they watch the pointer
@@ -504,12 +645,13 @@
       }
       o.position.copy(t.p);
       o.quaternion.copy(qa).slerp(qb, tidy);
+      if (t.whirl) o.quaternion.multiply(qa.setFromAxisAngle(up, t.whirl ** 2 * Math.PI * 4));
       o.scale.setScalar(Math.max(0.0001, t.s * t.grow));
       if (t === hot) o.position.z += 1;
       o.updateMatrix();
       t.mesh.setMatrixAt(t.k, o.matrix);
     }
-    for (const p of order) meshes[p].instanceMatrix.needsUpdate = true;
+    for (const m of meshes) m.instanceMatrix.needsUpdate = true;
     gl.render(scene, camera);
   }
   let wide = VW(),
