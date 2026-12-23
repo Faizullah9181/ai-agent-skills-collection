@@ -250,7 +250,8 @@ def render_site(root: Path, catalog: dict) -> str:
         own = e["repo"] == "this-repo"
         login = "own" if own else e.get("author") or e["repo"].split("/")[0]
         url = e["repo"] if e.get("archive") else f"https://github.com/{e['repo']}"
-        skills.append([e["name"], e["pack"], login, e["use_when"], "" if own else url])
+        core = int(e["tier"] == "core")
+        skills.append([e["name"], e["pack"], login, e["use_when"], "" if own else url, core])
     authors = {
         login: [name, links.get(login, f"https://github.com/{login}")]
         for login, name in catalog["authors"].items()

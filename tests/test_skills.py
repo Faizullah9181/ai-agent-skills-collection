@@ -613,6 +613,19 @@ class Credits(LibraryCase):
         self.assertIn("uncredited", " ".join(skills.catalog_problems(catalog)))
 
 
+class Site(unittest.TestCase):
+    def test_page_data_lists_every_skill_with_a_known_author(self) -> None:
+        catalog = json.loads((skills.ROOT / "catalog" / "skills.json").read_text("utf-8"))
+        text = extras.render_site(skills.ROOT, catalog)
+        data = json.loads(text.split("window.DATA = ", 1)[1].rstrip(";\n"))
+        self.assertEqual(len(data["skills"]), len(catalog["skills"]))
+        core = sum(e["tier"] == "core" for e in catalog["skills"])
+        self.assertEqual(sum(row[5] for row in data["skills"]), core)
+        for name, pack, author, *_ in data["skills"]:
+            self.assertIn(author, {*data["authors"], "own"}, name)
+            self.assertIn(pack, data["packs"], name)
+
+
 class RealLibrary(unittest.TestCase):
     def test_the_command_line_runs(self) -> None:
         script = skills.ROOT / "scripts" / "skills.py"
