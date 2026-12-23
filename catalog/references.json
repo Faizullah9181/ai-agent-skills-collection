@@ -1,0 +1,323 @@
+{
+  "groups": {
+    "video": "Video from code",
+    "motion": "Animation and scrolling",
+    "three-d": "3D and backgrounds",
+    "ui": "Components and page design",
+    "images": "Images and Nano Banana"
+  },
+  "items": [
+    {
+      "group": "video",
+      "repo": "remotion-dev/remotion",
+      "author": "Remotion",
+      "use": "Making videos from React components",
+      "license": "Free for individuals and companies of up to 3; paid above"
+    },
+    {
+      "group": "video",
+      "repo": "motion-canvas/motion-canvas",
+      "author": "Motion Canvas",
+      "use": "Explainer animations in TypeScript with a live editor",
+      "license": "MIT"
+    },
+    {
+      "group": "video",
+      "repo": "ManimCommunity/manim",
+      "author": "Manim Community",
+      "use": "Maths and science animations in Python",
+      "license": "MIT"
+    },
+    {
+      "group": "motion",
+      "repo": "greensock/GSAP",
+      "author": "GreenSock",
+      "use": "Timelines, scroll effects and transitions on any page",
+      "license": "GSAP standard licence, free",
+      "skill": "gsap-core"
+    },
+    {
+      "group": "motion",
+      "repo": "motiondivision/motion",
+      "author": "Motion",
+      "use": "Animation in React, JavaScript and Vue",
+      "license": "MIT",
+      "skill": "animate"
+    },
+    {
+      "group": "motion",
+      "repo": "juliangarnier/anime",
+      "author": "Julian Garnier",
+      "use": "Small animation engine for sequences and SVG",
+      "license": "MIT"
+    },
+    {
+      "group": "motion",
+      "repo": "airbnb/lottie-web",
+      "author": "Airbnb",
+      "use": "Playing After Effects animations on a page",
+      "license": "MIT"
+    },
+    {
+      "group": "motion",
+      "repo": "rive-app/rive-wasm",
+      "author": "Rive",
+      "use": "Interactive characters with states, on the web",
+      "license": "MIT",
+      "skill": "rive"
+    },
+    {
+      "group": "motion",
+      "repo": "darkroomengineering/lenis",
+      "author": "darkroom.engineering",
+      "use": "Smooth scrolling",
+      "license": "MIT",
+      "skill": "lenis"
+    },
+    {
+      "group": "motion",
+      "repo": "swup/swup",
+      "author": "swup",
+      "use": "Page transitions on sites rendered by a server",
+      "license": "MIT"
+    },
+    {
+      "group": "three-d",
+      "repo": "mrdoob/three.js",
+      "author": "mrdoob",
+      "use": "3D in the browser",
+      "license": "MIT",
+      "skill": "threejs-fundamentals"
+    },
+    {
+      "group": "three-d",
+      "repo": "pmndrs/react-three-fiber",
+      "author": "Poimandres",
+      "use": "three.js scenes as React components",
+      "license": "MIT",
+      "skill": "threejs-react-three-fiber"
+    },
+    {
+      "group": "three-d",
+      "repo": "pmndrs/react-postprocessing",
+      "author": "Poimandres",
+      "use": "Glow, blur and grain on a React three.js scene",
+      "license": "MIT"
+    },
+    {
+      "group": "three-d",
+      "repo": "theatre-js/theatre",
+      "author": "Theatre.js",
+      "use": "Moving cameras and objects on a visual timeline. No update since August 2024",
+      "license": "Apache-2.0"
+    },
+    {
+      "group": "three-d",
+      "repo": "pixijs/pixijs",
+      "author": "PixiJS",
+      "use": "Fast 2D graphics, particles and games",
+      "license": "MIT",
+      "skill": "pixijs"
+    },
+    {
+      "group": "three-d",
+      "repo": "shuding/cobe",
+      "author": "Shu Ding",
+      "use": "A tiny 3D globe",
+      "license": "MIT"
+    },
+    {
+      "group": "three-d",
+      "repo": "paper-design/shaders",
+      "author": "Paper",
+      "use": "Ready-made animated shader backgrounds",
+      "license": "Apache-2.0"
+    },
+    {
+      "group": "three-d",
+      "repo": "ruucm/shadergradient",
+      "author": "ruucm",
+      "use": "Moving 3D gradients",
+      "license": "None stated: ask before using it in a product"
+    },
+    {
+      "group": "three-d",
+      "repo": "blendi-remade/dioramas",
+      "author": "Blendi",
+      "use": "Twenty example 3D sites, with the engine and prompts behind them. Models cost about $1.20 each to generate",
+      "license": "MIT"
+    },
+    {
+      "group": "three-d",
+      "repo": "xikhar/playbanana3",
+      "author": "Shikhar",
+      "use": "Turning a picture and its depth maps into a scene you can orbit",
+      "license": "MIT"
+    },
+    {
+      "group": "ui",
+      "repo": "magicuidesign/magicui",
+      "author": "Magic UI",
+      "use": "Animated React blocks to copy in",
+      "license": "MIT",
+      "skill": "magic-ui"
+    },
+    {
+      "group": "ui",
+      "repo": "DavidHDev/react-bits",
+      "author": "David Haz",
+      "use": "Animated React buttons, cards and text",
+      "license": "MIT with Commons Clause: fine in your site, not for resale"
+    },
+    {
+      "group": "ui",
+      "repo": "nolly-studio/cult-ui",
+      "author": "Cult UI",
+      "use": "Animated shadcn/ui components",
+      "license": "MIT"
+    },
+    {
+      "group": "ui",
+      "repo": "nolimits4web/swiper",
+      "author": "Vladimir Kharlampidi",
+      "use": "Touch sliders and carousels",
+      "license": "MIT"
+    },
+    {
+      "group": "ui",
+      "repo": "abi/screenshot-to-code",
+      "author": "Abi Raja",
+      "use": "An app that turns a screenshot into a page",
+      "license": "MIT"
+    },
+    {
+      "group": "ui",
+      "repo": "JCodesMore/ai-website-cloner-template",
+      "author": "JCodesMore",
+      "use": "A project template for rebuilding a site you own",
+      "license": "MIT",
+      "skill": "clone-website"
+    },
+    {
+      "group": "ui",
+      "repo": "VoltAgent/awesome-design-md",
+      "author": "VoltAgent",
+      "use": "Studying how known brands' design systems work. Do not ship another brand's look",
+      "license": "MIT, but some files inside forbid copying"
+    },
+    {
+      "group": "ui",
+      "repo": "pbakaus/impeccable",
+      "author": "Paul Bakaus",
+      "use": "A large design skill. Installed from its own repo because it downloads a program",
+      "license": "Apache-2.0"
+    },
+    {
+      "group": "ui",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "author": "Next Level Builder",
+      "use": "A searchable database of palettes, fonts and styles",
+      "license": "MIT"
+    },
+    {
+      "group": "ui",
+      "repo": "anthropics/claude-code",
+      "author": "Anthropic",
+      "use": "Anthropic's plugins, including the design one",
+      "license": "Anthropic's own terms",
+      "skill": "frontend-design"
+    },
+    {
+      "group": "images",
+      "repo": "PicoTrex/Awesome-Nano-Banana-images",
+      "author": "PicoTrex",
+      "use": "A gallery of images with the prompts behind them",
+      "license": "Apache-2.0"
+    },
+    {
+      "group": "images",
+      "repo": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "author": "YouMind OpenLab",
+      "use": "More than 10,000 image prompts with previews",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "group": "images",
+      "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+      "author": "VigoZhao",
+      "use": "Style files that keep one look across many images",
+      "license": "MIT"
+    },
+    {
+      "group": "images",
+      "repo": "maobao-ai/banana3-25d-parallax",
+      "author": "akula_lin",
+      "use": "One flat image into a 2.5D parallax video",
+      "license": "MIT",
+      "skill": "banana3-25d-parallax"
+    },
+    {
+      "group": "images",
+      "repo": "maobao-ai/banana3-3d-poster",
+      "author": "akula_lin",
+      "use": "A product photo into a moving 3D poster",
+      "license": "MIT",
+      "skill": "banana3-3d-poster"
+    },
+    {
+      "group": "images",
+      "repo": "Anionex/banana-slides",
+      "author": "anionex",
+      "use": "An app that turns an outline into slides",
+      "license": "AGPL-3.0: run it, but do not build it into a closed product"
+    },
+    {
+      "group": "images",
+      "repo": "HisMax/RedInk",
+      "author": "Histone",
+      "use": "An app for image-and-text social posts",
+      "license": "CC BY-NC-SA 4.0: not for commercial use"
+    },
+    {
+      "group": "images",
+      "repo": "markfulton/NanoBananaEditor",
+      "author": "Mark Fulton",
+      "use": "An image editor with full version history",
+      "license": "AGPL-3.0: run it, but do not build it into a closed product"
+    },
+    {
+      "group": "images",
+      "repo": "ffroliva/gflow-cli",
+      "author": "Flavio Oliva",
+      "use": "Google Flow images and video from the terminal. It automates your Google account and its reCAPTCHA check, which could get the account blocked, so it is linked only",
+      "license": "MIT"
+    }
+  ],
+  "posts": [
+    {
+      "by": "@Bruceisrich",
+      "url": "https://x.com/Bruceisrich/status/2129928851094388986",
+      "about": "the two Vox-style kits: `map-story-collage` (first) and `case-file-story` (V2)"
+    },
+    {
+      "by": "@de1lymoon",
+      "url": "https://x.com/de1lymoon/status/2135483087614332962",
+      "about": "12 repositories for motion design"
+    },
+    {
+      "by": "@de1lymoon",
+      "url": "https://x.com/de1lymoon/status/2134752478663164189",
+      "about": "12 repositories for Nano Banana, with a one-prompt layered site"
+    },
+    {
+      "by": "@cryptowluha",
+      "url": "https://x.com/cryptowluha/status/2135460643071213737",
+      "about": "20 repositories for web design"
+    },
+    {
+      "by": "@0xDeniAi",
+      "url": "https://x.com/0xDeniAi/status/2135508569873084883",
+      "about": "building a Blender scene through MCP"
+    }
+  ]
+}
