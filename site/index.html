@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Agent Skills Collection</title>
+<meta name="description" content="222 agent skills and 7 MCP servers for Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot, sorted by job, with every author credited.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#b4bcff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%238b3dff'/%3E%3Ccircle cx='11' cy='14' r='3' fill='%2317124f'/%3E%3Ccircle cx='21' cy='14' r='3' fill='%2317124f'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/bagel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#skills">Skip to the skills</a>
+<header class="bar">
+  <a class="mark" href="#top">Agent skills</a>
+  <nav aria-label="Page"><a href="#skills">Skills</a><a href="#mcp">MCP servers</a><a href="#setup">Set up</a></nav>
+</header>
+<canvas id="toys" aria-hidden="true"></canvas>
+<div id="tip" role="status" hidden></div>
+
+<main id="top">
+  <section class="hero" data-form="hero">
+    <h1>Hand your agent the right skill</h1>
+    <div class="lead">
+      <p><b data-n="skills">222</b> skills by <b data-n="authors">72</b> authors, sorted by the job they do. They work in Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot.</p>
+      <p class="go"><a class="btn" href="#setup">Set it up</a><a class="btn quiet" href="#skills">Browse all skills</a></p>
+    </div>
+  </section>
+
+  <section class="scene" data-form="packs">
+    <div class="stage">
+      <h2>Every toy is a skill. Its shape is the job.</h2>
+      <div id="packs"></div>
+    </div>
+  </section>
+
+  <section class="scene" data-form="jobs" id="jobs">
+    <div class="stage jobs">
+      <div class="ask">
+        <h2>What are you making?</h2>
+        <div id="joblist" role="group" aria-label="Choose a job"></div>
+      </div>
+      <div class="answer" aria-live="polite">
+        <p id="say"></p>
+        <button class="btn" type="button" id="copysay">Copy this prompt</button>
+      </div>
+      <div id="picked" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="scene" data-form="authors">
+    <div class="stage authors">
+      <div class="sky">
+        <h2>Built by <span data-n="authors">72</span> authors</h2>
+        <p>One toy per skill, grouped by who made it. This collection picks, pins and checks their work. The work, and the credit, is theirs.</p>
+      </div>
+      <div id="tops" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="sheet" id="skills">
+    <div class="wrap">
+      <h2>All the skills</h2>
+      <div class="find">
+        <label for="q">Search by name, job or author</label>
+        <input id="q" type="search" autocomplete="off" placeholder="Try scroll, deck or testing">
+        <div id="filters" role="group" aria-label="Filter by category"></div>
+        <p id="count" aria-live="polite"></p>
+      </div>
+      <ul id="list"></ul>
+      <button class="btn" type="button" id="more">Show all</button>
+    </div>
+  </section>
+
+  <section class="ink" id="mcp">
+    <div class="wrap">
+      <h2>Tools to go with them</h2>
+      <p class="big">A skill tells your agent how to do a job. An MCP server gives it something to do it with, such as Blender or a real browser.</p>
+      <ul id="servers"></ul>
+      <h3>Libraries, apps and prompt collections worth knowing</h3>
+      <div id="refs"></div>
+    </div>
+  </section>
+
+  <section class="scene last" data-form="setup" id="setup">
+    <div class="stage setup">
+      <div class="steps">
+        <h2>Ready in two commands</h2>
+        <ol>
+          <li><p>Install the client. You need git, Python 3.11 and uv.</p><div class="cmd"><code>uv tool install git+https://github.com/Faizullah9181/ai-agent-skills-collection</code><button type="button">Copy</button></div></li>
+          <li><p>Give every agent on your computer the best skills.</p><div class="cmd"><code>agent-skills setup</code><button type="button">Copy</button></div></li>
+        </ol>
+        <p>Later, one command updates them all. Skills you edited are left alone.</p>
+        <div class="cmd"><code>agent-skills update</code><button type="button">Copy</button></div>
+        <p class="note">The repository is private for now, so installing needs an account with access.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Thank you</h2>
+    <p id="credits"></p>
+    <p class="fine">Each skill keeps its author's licence. This collection is not affiliated with the authors.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="page.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="toys.js"></script>
+</body>
+</html>
