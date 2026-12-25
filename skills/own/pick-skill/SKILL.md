@@ -1,6 +1,6 @@
 ---
 name: pick-skill
-description: Router for the AI Agent Skills Collection. Picks the right skill, or a short sequence of skills, for a job - code, tests, debugging, review, website, landing page, 3D or scroll site, component polish, animation, mascot, reviews, video, slide deck, diagram - and settles which one wins when they disagree. Use at the start of a task, when several skills could apply, or when the user asks "which skill should I use".
+description: Router for the AI Agent Skills Collection. Picks the right skill, or a short sequence of skills, for a job - code, tests, debugging, review, website, landing page, 3D or scroll site, Blender model or render, component polish, animation, mascot, reviews, video, slide deck, diagram - and settles which one wins when they disagree. Use at the start of a task, when several skills could apply, or when the user asks "which skill should I use".
 ---
 
 # Pick a skill
@@ -23,6 +23,11 @@ missing and carry on with the closest you have.
 | Walk through a real place | `walk-in` | `jury` |
 | Live 3D scene or product | `threejs-scene`; in React, `threejs-react-three-fiber` | `site-check` |
 | 3D model too heavy | `threejs-asset-pipeline` | `site-check` |
+| Model, rig, light or render in Blender | `blender-core`, then the one `blender-*` skill for the step | `blender-asset-qa` |
+| Photo of an object into an editable three.js model | `img2threejs`, always with `--profile procedural-generic` | `site-check` |
+| Scene that should look like folded paper | `papercraft` | `site-check` |
+| Show how a machine or system works, as a cutaway drawing | `anatomy` | its own `capture.mjs` |
+| 3D scene matched to a target picture, time and tokens to spend | `dream-loop`, alone (can be paid) | |
 | Animated background | `scrolltide-shaders` | its own `shadercheck.mjs` |
 | Award-style site, time and tokens to spend | `awwwards`, alone | `jury` |
 | Reviews or testimonials | `reviews-section` | `better-layout` |
@@ -57,6 +62,10 @@ missing and carry on with the closest you have.
 For code: `grilling` when the request is vague, `spec-driven-development` for something new, `tdd` to
 build logic, `diagnosing-bugs` when it breaks, `matt-code-review` before merging.
 
+For Blender, the `blender-*` skills come first: they ship scripts and check their work. Skills without
+that prefix (`vehicle-artist`, `noir-style`, `unity-export` and so on) add a look, a genre or an engine.
+Some name settings that newer versions of Blender dropped, so check them.
+
 Choosing a library, a prompt collection or an MCP server (Blender, Chrome, Spline, image generation)?
 Read [references/tools.md](references/tools.md).
 
@@ -84,5 +93,6 @@ Highest first:
 
 - Never invent customers, quotes, logos, ratings or numbers. Use marked placeholders and list them.
 - Respect reduced motion, keep focus visible, and check at 360px as well as desktop.
-- Ask before anything that spends money (image, video or voice generation) and give an estimate.
+- Ask before anything that spends money (image, video, voice or 3D generation) and give an estimate.
+  This beats a skill that says to use a key it finds, as `dream-loop` does.
 - Look at the result in a browser before calling it done. If you could not, say so.
