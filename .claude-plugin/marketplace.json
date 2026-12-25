@@ -68,7 +68,8 @@
         "./skills/moh4696/threejs-scene",
         "./skills/moh4696/site-check",
         "./skills/cloudai-x/threejs-react-three-fiber",
-        "./skills/cloudai-x/threejs-asset-pipeline"
+        "./skills/cloudai-x/threejs-asset-pipeline",
+        "./skills/xikhar/papercraft"
       ]
     },
     {
@@ -134,6 +135,21 @@
         "./skills/addyosmani/seo",
         "./skills/addyosmani/web-quality-audit",
         "./skills/microsoft/playwright-cli"
+      ]
+    },
+    {
+      "name": "blender-skills",
+      "description": "Modelling, rigging, light, renders and export in Blender",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/el4cteo/blender-asset-qa",
+        "./skills/el4cteo/blender-core",
+        "./skills/el4cteo/blender-export-pipelines",
+        "./skills/el4cteo/blender-hardsurface-modeling",
+        "./skills/el4cteo/blender-lighting-lookdev",
+        "./skills/el4cteo/blender-pbr-materials",
+        "./skills/el4cteo/blender-rendering"
       ]
     }
   ]

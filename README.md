@@ -1,11 +1,11 @@
 # AI Agent Skills Collection
 
-**222 skills for Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot, by 72 authors, plus MCP
+**361 skills for Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot, by 78 authors, plus MCP
 servers and references. One command to set up, add and update them.**
 
 **[Browse every skill on the website](https://faizullah9181.github.io/ai-agent-skills-collection/)**
 
-[![The website: 222 skills as 3D toys around the words Hand your agent the right skill](site/preview.jpg)](https://faizullah9181.github.io/ai-agent-skills-collection/)
+[![The website: 361 skills as 3D toys around the words Hand your agent the right skill](site/preview.jpg)](https://faizullah9181.github.io/ai-agent-skills-collection/)
 
 Agent skills (`SKILL.md`) for engineering, UI and web design, 3D websites, animation, mascots, video,
 PowerPoint and slide decks. More kinds, such as model training and AI examples, will follow.
@@ -83,7 +83,8 @@ its context, and competing style rules make the output worse.
 | `ui` | Type, colour, spacing, buttons, badges, states, review | `frontend-design`, `better-interface`, `emil-design-eng` |
 | `motion` | Animation, gestures, GSAP | `animate`, `gsap-scrolltrigger` |
 | `sites` | Landing pages, sections, reviews, scroll films | `scrolltide-ai-studio`, `walk-in`, `reviews-section` |
-| `three-d` | Three.js, shaders, backgrounds, 3D assets | `threejs-scene`, `scrolltide-shaders` |
+| `three-d` | Three.js, shaders, backgrounds, 3D assets | `threejs-scene`, `scrolltide-shaders`, `papercraft` |
+| `blender` | Modelling, rigging, light, renders and export in Blender | `blender-core`, `blender-lighting-lookdev` |
 | `mascots` | Characters that react | `state-driven-mascot`, `page-mascot` |
 | `video` | Launch videos, demos, sound, editing | `brag-slim`, `hyperframes`, `map-story-collage`, `case-file-story` |
 | `decks` | PowerPoint, HTML slides, diagrams, charts | `pptx`, `frontend-slides`, `diagram-design` |
@@ -100,13 +101,15 @@ with or endorsed by any of them. If one is useful to you, star or follow the ori
 <!-- credits:start -->
 | Author | Skills | Original | Folder | Licence |
 |---|---|---|---|---|
+| [arjun shukla](https://github.com/arjun988) | 95 | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | [`arjun988`](skills/arjun988) | MIT |
 | [Addy Osmani](https://github.com/addyosmani) | 32 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills), [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | [`addyosmani`](skills/addyosmani) | MIT |
+| [EL4CTEO](https://github.com/EL4CTEO) | 28 | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | [`el4cteo`](skills/el4cteo) | MIT |
 | [Matt Pocock](https://github.com/mattpocock) | 28 | [mattpocock/skills](https://github.com/mattpocock/skills) | [`mattpocock`](skills/mattpocock) | MIT |
 | [Emil Kowalski](https://github.com/emilkowalski) | 23 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | [`emilkowalski`](skills/emilkowalski) | MIT |
+| [CloudAI-X](https://github.com/CloudAI-X) | 18 | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | [`cloudai-x`](skills/cloudai-x) | MIT |
 | [Jakub Krehel](https://github.com/jakubkrehel) | 11 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | [`jakubkrehel`](skills/jakubkrehel) | MIT |
 | [GreenSock](https://github.com/greensock) | 8 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | [`greensock`](skills/greensock) | MIT |
 | [m0h](https://github.com/Moh4696) | 8 | [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) | [`moh4696`](skills/moh4696) | MIT |
-| [CloudAI-X](https://github.com/CloudAI-X) | 6 | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | [`cloudai-x`](skills/cloudai-x) | MIT |
 | [Meng To](https://github.com/MengTo) | 6 | [MengTo/Skills](https://github.com/MengTo/Skills) | [`mengto`](skills/mengto) | MIT |
 | [andreworia](https://github.com/andreworia) | 5 | [andreworia/claude-powerpoint-skills](https://github.com/andreworia/claude-powerpoint-skills) | [`andreworia`](skills/andreworia) | MIT |
 | [Anthropic](https://github.com/anthropics) | 5 | [anthropics/skills](https://github.com/anthropics/skills) | [`anthropics`](skills/anthropics) | Apache-2.0 |
@@ -123,6 +126,7 @@ with or endorsed by any of them. If one is useful to you, star or follow the ori
 | [akula_lin](https://github.com/maobao-ai) | 2 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax), [maobao-ai/banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) | [`maobao-ai`](skills/maobao-ai) | MIT |
 | [Simone Leonelli](https://github.com/MustBeSimo) | 2 | [MustBeSimo/web-design-studio](https://github.com/MustBeSimo/web-design-studio) | [`mustbesimo`](skills/mustbesimo) | MIT |
 | [Otabek Abdiraimov](https://github.com/abdiraimov-otabek) | 1 | [abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill) | [`abdiraimov-otabek`](skills/abdiraimov-otabek) | MIT |
+| [Anshu Chimala](https://github.com/achimala) | 1 | [achimala/dream-loop](https://github.com/achimala/dream-loop) | [`achimala`](skills/achimala) | MIT |
 | [Alisa](https://github.com/Alisa0808) | 1 | [Alisa0808/vox-director](https://github.com/Alisa0808/vox-director) | [`alisa0808`](skills/alisa0808) | MIT |
 | [Bart](https://github.com/Barty-Bart) | 1 | [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics) | [`barty-bart`](skills/barty-bart) | MIT |
 | [Browser Use](https://github.com/browser-use) | 1 | [browser-use/video-use](https://github.com/browser-use/video-use) | [`browser-use`](skills/browser-use) | MIT |
@@ -137,6 +141,7 @@ with or endorsed by any of them. If one is useful to you, star or follow the ori
 | [Georges Petrov](https://github.com/gmpetrov) | 1 | [gmpetrov/agent-screenplay](https://github.com/gmpetrov/agent-screenplay) | [`gmpetrov`](skills/gmpetrov) | MIT |
 | [Google Labs Code](https://github.com/google-labs-code) | 1 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | [`google-labs-code`](skills/google-labs-code) | Apache-2.0 |
 | [Damir Sokolovsky](https://github.com/heydamir) | 1 | [heydamir/unslop](https://github.com/heydamir/unslop) | [`heydamir`](skills/heydamir) | CC-BY-4.0 |
+| [img2x](https://github.com/img2threejs) | 1 | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | [`img2threejs`](skills/img2threejs) | Apache-2.0 |
 | [Jaksen Charles](https://github.com/Jaksenc) | 1 | [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) | [`jaksenc`](skills/jaksenc) | MIT |
 | [JCodesMore](https://github.com/JCodesMore) | 1 | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | [`jcodesmore`](skills/jcodesmore) | MIT |
 | [AI不止语](https://github.com/jnMetaCode) | 1 | [jnMetaCode/ai-shortfilm-prompts](https://github.com/jnMetaCode/ai-shortfilm-prompts) | [`jnmetacode`](skills/jnmetacode) | MIT |
@@ -169,7 +174,9 @@ with or endorsed by any of them. If one is useful to you, star or follow the ori
 | [Praneeth Kawya Thathsara](https://github.com/uianimation) | 1 | [uianimation/rive-skill](https://github.com/uianimation/rive-skill) | [`uianimation`](skills/uianimation) | MIT |
 | [Vincent Schmalbach](https://github.com/vincentsch) | 1 | [vincentsch/explainroo](https://github.com/vincentsch/explainroo) | [`vincentsch`](skills/vincentsch) | MIT |
 | [WH-2099](https://github.com/WH-2099) | 1 | [WH-2099/mermaid-skill](https://github.com/WH-2099/mermaid-skill) | [`wh-2099`](skills/wh-2099) | MIT |
+| [Ryan](https://github.com/wheresryan22) | 1 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | [`wheresryan22`](skills/wheresryan22) | MIT |
 | [Seth Hobson](https://github.com/wshobson) | 1 | [wshobson/agents](https://github.com/wshobson/agents) | [`wshobson`](skills/wshobson) | MIT |
+| [Shikhar](https://github.com/xikhar) | 1 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | [`xikhar`](skills/xikhar) | MIT |
 | [yctimlin](https://github.com/yctimlin) | 1 | [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) | [`yctimlin`](skills/yctimlin) | MIT |
 | [Zara Zhang](https://github.com/zarazhangrui) | 1 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | [`zarazhangrui`](skills/zarazhangrui) | MIT |
 <!-- credits:end -->

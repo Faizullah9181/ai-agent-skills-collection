@@ -76,3 +76,4 @@ Generated from `catalog/references.json` by `python scripts/skills.py index`. Do
 - [@de1lymoon](https://x.com/de1lymoon/status/2134752478663164189): 12 repositories for Nano Banana, with a one-prompt layered site
 - [@cryptowluha](https://x.com/cryptowluha/status/2135460643071213737): 20 repositories for web design
 - [@0xDeniAi](https://x.com/0xDeniAi/status/2135508569873084883): building a Blender scene through MCP
+- [@0xKapri](https://x.com/0xKapri/status/2136172984956035256): 8 repositories for 3D with AI: Blender, three.js and paper worlds
