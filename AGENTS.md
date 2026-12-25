@@ -17,6 +17,7 @@ Agent Skills Collection.
 | Buttons, padding, badges, type, colour | `ui` | `better-interface` (review) or `tactile-design` (build) |
 | Animation, drag, scroll timeline | `motion` | `animate` |
 | 3D, shaders, WebGL | `three-d` | `threejs-scene` |
+| Model, rig or render in Blender | `blender` | `blender-core` |
 | Mascot or character | `mascots` | `state-driven-mascot` |
 | Video, demo, captions, sound | `video` | `brag-slim` or `hyperframes` |
 | PPT, deck, diagram, infographic | `decks` | `ghost-deck-skeleton`, then `pptx` or `frontend-slides` |
