@@ -20,6 +20,7 @@ Python 3.11 or later, git, and `uv` for the linter. Install the hooks once with
 4. **Add it:** `python scripts/skills.py add OWNER/REPO --pack PACK --skill NAME`. This pins the
    commit, scans the files, reads the licence, copies the skill to `skills/<author>/` and credits the
    author. A licence it does not recognise means the skill is fetched on install, not stored.
+   If skills read a folder beside them, such as `../references/`, name it with `--shared PATH`.
    A new kind of skill gets its own pack: `--pack model-training --about "Training and tuning models"`.
 5. Improve the entry in `catalog/skills.json`: `use_when` finishes the sentence "use it when";
    put keys, paid services and tools in `requires`. Then run `index` and `check`.

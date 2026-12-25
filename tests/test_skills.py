@@ -207,6 +207,39 @@ class Vendor(LibraryCase):
         copied = (skills.skill_dir(item) / "SKILL.md").read_bytes()
         self.assertEqual(copied, body.replace(b"name: code-review", b"name: matt-review"))
 
+    def shared_checkout(self) -> Path:
+        checkout = self.root / "checkout"
+        for path, text in {
+            "skills/polish/SKILL.md": "Read ../references/units.md first.",
+            "skills/polish/references/own.md": "own",
+            "skills/references/units.md": "metres",
+        }.items():
+            (checkout / path).parent.mkdir(parents=True, exist_ok=True)
+            (checkout / path).write_text(text, encoding="utf-8")
+        return checkout
+
+    def test_shared_files_travel_with_the_skill(self) -> None:
+        item = entry(shared="skills/references")
+        folder = skills.skill_dir(item)
+        skills.copy_skill(item, self.shared_checkout(), folder)
+        self.assertEqual(
+            (folder / "SKILL.md").read_text("utf-8"), "Read references/units.md first."
+        )
+        self.assertEqual((folder / "references" / "units.md").read_text("utf-8"), "metres")
+        self.assertEqual((folder / "references" / "own.md").read_text("utf-8"), "own")
+
+    def test_a_shared_file_never_replaces_the_skills_own(self) -> None:
+        checkout = self.shared_checkout()
+        (checkout / "skills" / "references" / "own.md").write_text("theirs", encoding="utf-8")
+        item = entry(shared="skills/references")
+        with self.assertRaisesRegex(skills.SkillsError, "own.md"):
+            skills.copy_skill(item, checkout, skills.skill_dir(item))
+
+    def test_shared_folders_are_fetched_too(self) -> None:
+        with mock.patch.object(skills, "fetch_commit") as fetch:
+            skills.fetch_source([entry(shared="skills/references")], SHA, self.root)
+        self.assertEqual(fetch.call_args.args[2], ["skills/polish", "skills/references"])
+
     def test_folded_descriptions_are_read(self) -> None:
         header = skills.frontmatter("---\nname: x\ndescription: >\n  one\n  two\n---\n")
         self.assertEqual(header, {"name": "x", "description": "one two"})
@@ -457,6 +490,19 @@ class Add(LibraryCase):
         self.assertEqual(self.run_cli(*args)[0], 2)
         self.assertEqual(self.run_cli(*args, "--about", "Training models")[0], 0)
         self.assertEqual(skills.load_catalog()["packs"]["model-training"], "Training models")
+
+    def test_shared_files_are_recorded_only_where_a_skill_uses_them(self) -> None:
+        self.offer("shine", "Read ../common/units.md first.")
+        common = self.upstream / "skills" / "common"
+        common.mkdir()
+        (common / "units.md").write_text("metres", encoding="utf-8")
+        args = ("--skill", "glow", "--skill", "shine", "--shared", "skills/common")
+        code, out = self.add(*args)
+        self.assertEqual(code, 0, out)
+        found = {e["name"]: e.get("shared") for e in skills.load_catalog()["skills"]}
+        self.assertEqual((found["glow"], found["shine"]), (None, "skills/common"))
+        self.assertTrue((skills.SKILLS / "newbie" / "shine" / "common" / "units.md").exists())
+        self.assertEqual(self.run_cli("check")[0], 0)
 
     def test_an_author_can_be_installed_whole(self) -> None:
         self.add()

@@ -337,7 +337,8 @@ def fetch_source(entries: list[dict], sha: str, into: Path) -> None:
     """Fetch skills that share a source: one commit on GitHub, or one zip on a web page."""
     first = entries[0]
     if not first.get("archive"):
-        fetch_commit(first["repo"], sha, [e["path"] for e in entries], into)
+        shared = {e["shared"] for e in entries if e.get("shared")}
+        fetch_commit(first["repo"], sha, [e["path"] for e in entries] + sorted(shared), into)
         return
     data = download(first["archive"])
     if hashlib.sha256(data).hexdigest() != sha:
@@ -364,12 +365,33 @@ def copy_skill(entry: dict, checkout: Path, target: Path) -> None:
     # A nested .gitattributes or .gitignore would override ours: files would change or go missing.
     skip = shutil.ignore_patterns(".git*", "__pycache__", *entry.get("exclude", []))
     shutil.copytree(source, target, ignore=skip)
+    if entry.get("shared"):
+        copy_shared(entry, checkout / entry["shared"], target)
     if entry.get("renamed"):
         rename_skill(target, entry["name"])
     if not any(LICENSE_FILE.match(p.name) for p in target.iterdir()):
         for path in checkout.iterdir():
             if path.is_file() and LICENSE_FILE.match(path.name):
                 shutil.copy2(path, target / path.name)
+
+
+def uses_shared(folder: Path, shared: str) -> bool:
+    """Whether SKILL.md reads the shared folder beside the skill, such as ../references/."""
+    return f"../{Path(shared).name}/" in (folder / "SKILL.md").read_text(encoding="utf-8")
+
+
+def copy_shared(entry: dict, shared: Path, target: Path) -> None:
+    """Give a skill its own copy of files its author keeps beside all the skills."""
+    if not shared.is_dir():
+        raise SkillsError(f"{entry['name']}: no shared folder at {entry['shared']}")
+    for path in files_in(shared):
+        own = target / shared.name / path.relative_to(shared)
+        if own.exists():
+            raise SkillsError(f"{entry['name']}: {own.name} is both its own and a shared file")
+        own.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(path, own)
+    skill_md, link = target / "SKILL.md", f"{shared.name}/".encode()
+    skill_md.write_bytes(skill_md.read_bytes().replace(b"../" + link, link))
 
 
 def sync_group(repo: str, sha: str, entries: list[dict]) -> dict[str, dict]:
@@ -780,7 +802,8 @@ def cmd_add(args: argparse.Namespace) -> int:
     try:
         checkout = temp / "checkout"
         checkout.mkdir()
-        fetch_commit(repo, sha, [found[w] for w in wanted], checkout)
+        shared = [args.shared.strip("/")] if args.shared else []
+        fetch_commit(repo, sha, [found[w] for w in wanted] + shared, checkout)
         staged: list[tuple[dict, Path]] = []
         problems = []
         for number, folder in enumerate(wanted):
@@ -788,6 +811,8 @@ def cmd_add(args: argparse.Namespace) -> int:
             entry = {"name": folder, "pack": args.pack, "repo": repo, "path": found[folder]}
             if args.exclude:
                 entry["exclude"] = args.exclude
+            if shared and uses_shared(checkout / found[folder], shared[0]):
+                entry["shared"] = shared[0]
             copy_skill(entry, checkout, target)
             header = frontmatter((target / "SKILL.md").read_text(encoding="utf-8"))
             entry["name"] = args.rename or header.get("name", folder)
@@ -1069,6 +1094,7 @@ def main(argv: list[str] | None = None) -> int:
     add.add_argument("--use-when", help="when to use it; default: its own description")
     add.add_argument("--requires", help="tools, keys and paid services it needs")
     add.add_argument("--exclude", action="append", help="files to leave out, such as *.mp4")
+    add.add_argument("--shared", help="a folder beside the skills that some of them read")
     add.add_argument("--rename", help="a different name, if the name is taken")
     add.set_defaults(run=cmd_add)
 

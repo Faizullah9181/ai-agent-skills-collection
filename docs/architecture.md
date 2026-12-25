@@ -19,7 +19,8 @@ catalog/skills.json --sync--> GitHub at a pinned commit --scan--> skills/<author
 | `use_when`, `requires` | Shown in the lists; `requires` names keys, tools and paid services |
 | `author`, `archive` | For a skill offered as a zip on a web page: who made it and where. `sha` is then the zip's sha256 |
 | `fetch` | Not stored here; downloaded from the author on install and compared with the lock |
-| `renamed` | The `name:` line in SKILL.md is rewritten. The only edit ever made to upstream text |
+| `renamed` | The `name:` line in SKILL.md is rewritten |
+| `shared` | A folder the author keeps beside the skills. It is copied into the skill, and its links in SKILL.md follow. This and `renamed` are the only edits ever made to upstream text |
 | `exclude` | File patterns left out, such as demo videos |
 | `reviewed` | A scanner finding a person has read and accepted: `hidden:FILE` or `pipe:FILE` |
 

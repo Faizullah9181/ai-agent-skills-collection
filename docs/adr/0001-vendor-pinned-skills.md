@@ -12,7 +12,7 @@ hold hundreds of overlapping skills, several are over 100 MB, and licences vary 
 ## Decision
 
 Keep a reviewed selection in this repository, each skill pinned to a full commit id and a content
-hash, with upstream files unmodified. Skills whose licence allows use but not redistribution, or
+hash, with upstream files unmodified except for a new name or a link to a shared folder. Skills whose licence allows use but not redistribution, or
 whose repository has no licence file, are listed and pinned but fetched from the author on install.
 Skills that are non-commercial, AGPL, very large, or that install hooks or binaries are left
 out, or linked from `references/`.
