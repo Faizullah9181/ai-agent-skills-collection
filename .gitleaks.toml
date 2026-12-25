@@ -7,3 +7,8 @@ useDefault = true
 description = "Public client identifiers in HeyGen's media-use: an OAuth client id and a PostHog write key"
 regexTarget = "secret"
 regexes = ['''^Zg3LF4FCLoeJoGs2YqMtZ17g$''', '''^phc_zjjbX0PnWxERXrMHhkEJWj9A9BhGVLRReICgsfTMmpx$''']
+
+[[allowlists]]
+description = "The sha256 of a file named jev_auth.py, in img2threejs's list of file hashes"
+regexTarget = "secret"
+regexes = ['''^f7f3f725429d0fc4969514c3814e3c59e520ed6b4468555cc31a4d437eee04f8$''']
