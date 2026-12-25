@@ -7,7 +7,7 @@
     node.append(...kids);
     return node;
   };
-  const names = { ui: 'Interface', motion: 'Motion', sites: 'Websites', 'three-d': '3D', mascots: 'Mascots', video: 'Video', decks: 'Slides', engineering: 'Engineering' };
+  const names = { ui: 'Interface', motion: 'Motion', sites: 'Websites', 'three-d': '3D', mascots: 'Mascots', video: 'Video', decks: 'Slides', engineering: 'Engineering', blender: 'Blender' };
   const about = {
     ui: 'Type, colour, spacing, buttons and states',
     motion: 'Animation, gestures and scroll',
@@ -17,12 +17,14 @@
     video: 'Launch films, captions and sound',
     decks: 'PowerPoint, web slides and diagrams',
     engineering: 'Specs, tests, debugging and review',
+    blender: 'Models, rigs, light and renders',
   };
   // From the pick-skill router: what to build with, then what to check it with.
   const jobs = [
     ['A landing page', ['frontend-design', 'copywriting'], 'better-interface'],
     ['Buttons and forms that feel good', ['tactile-design'], 'better-ui'],
     ['A live 3D scene', ['threejs-scene'], 'site-check'],
+    ['A 3D model in Blender', ['blender-core'], 'blender-asset-qa'],
     ['A page that plays like a film', ['scroll-film'], 'jury'],
     ['One good animation', ['animate'], 'review-animations'],
     ['A mascot that reacts', ['state-driven-mascot'], ''],
@@ -46,7 +48,7 @@
   let n = 0;
   h.replaceChildren(...words.flatMap((w) => [el('span', { className: 'w', ariaHidden: 'true' }, ...[...w].map((c) => el('span', { textContent: c, style: `--n:${n++}` }))), ' ']));
 
-  // The eight groups
+  // The groups
   App.packOrder = Object.keys(names).sort((a, b) => count[b] - count[a]);
   for (const p of App.packOrder) {
     const b = el(

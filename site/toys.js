@@ -94,6 +94,16 @@
         paint(new T.RoundedBoxGeometry(0.84, 0.36, 0.1, 3, 0.05).translate(0, -0.13, 0.1), hue('engineering')),
         ...['ui', 'motion', 'three-d'].map((p, i) => ball(0.055, -0.37 + i * 0.15, 0.24, 0.12, hue(p))),
       ),
+    // The three axes a modeller moves things along
+    blender: (c) => {
+      const arm = (turn, tip, x, y, z) => [paint(turn(new T.CapsuleGeometry(0.075, 0.44, 6, 14).translate(0, 0.3, 0)), c), ball(0.165, x, y, z, hue(tip))];
+      return join(
+        ball(0.27, 0, 0, 0, c),
+        ...arm((g) => g, 'three-d', 0, 0.58, 0),
+        ...arm((g) => g.rotateZ(-Math.PI / 2), 'ui', 0.58, 0, 0),
+        ...arm((g) => g.rotateX(Math.PI / 2), 'engineering', 0, 0, 0.58),
+      );
+    },
     'three-d': (c) => paint(new T.RoundedBoxGeometry(0.76, 0.76, 0.76, 6, 0.13), c),
     mascots: (c) =>
       join(
@@ -178,6 +188,7 @@
     motion: [0.35, 0, -0.35],
     sites: [0.12, -0.4, 0.08],
     'three-d': [0.6, 0.75, 0],
+    blender: [0.45, -0.7, 0],
     mascots: [0, 0, 0],
     video: [0.1, -0.4, 0],
     decks: [0.15, -0.45, 0.05],
@@ -244,17 +255,18 @@
       spots.push(best);
       return [...best, t.big * (tall ? 0.72 : 1.12), 0];
     });
-    // Eight sorted discs
-    const cols = tall ? 2 : 4,
-      rows = 8 / cols,
+    // One sorted disc per category
+    const cols = tall ? 3 : 5,
+      rows = Math.ceil(order.length / cols),
       top = box('.hint').bottom / innerHeight + (tall ? 0.03 : 0.045),
       cw = (W * (tall ? 0.96 : 0.92)) / cols,
       ch = (H * (0.97 - top)) / rows;
     const R = Math.min(cw * 0.42, (ch - (tall ? 0.9 : 1.75)) / 2),
-      gap = R / Math.sqrt(68),
+      gap = R / Math.sqrt(Math.max(...order.map((p) => toys.filter((t) => t.pack === p).length))),
       seat = {};
     order.forEach((p, i) => {
-      const x = ((i % cols) - (cols - 1) / 2) * cw,
+      const inRow = Math.min(cols, order.length - Math.floor(i / cols) * cols),
+        x = ((i % cols) - (inRow - 1) / 2) * cw,
         y = H / 2 - H * top - ch * Math.floor(i / cols) - R;
       seat[p] = [x, y, 0];
       const b = $(`#packs [data-pack="${p}"]`);
@@ -269,32 +281,39 @@
     });
     // A skyline: one stack per author, with single-skill authors along the front (rows on a phone)
     const seen = {},
-      lanes = (a) => (size[a] >= 8 ? 2 : 1),
+      lanes = (a) => (size[a] >= 8 ? Math.max(2, Math.round(size[a] / 19)) : 1),
+      floors = (a) => Math.ceil(size[a] / lanes(a)),
       towers = people.filter((a) => size[a] > 1),
       singles = people.filter((a) => size[a] === 1);
-    const long = size[people[0]];
+    const tallest = Math.max(...people.map(floors));
     const wideness = towers.reduce((sum, a) => sum + lanes(a) + 0.35, 0),
-      unit = Math.min((H * 0.6) / Math.ceil(long / 2), (W * 0.92) / wideness),
+      unit = Math.min((H * 0.6) / tallest, (W * 0.92) / wideness),
       left = {},
       floor = -H * 0.33,
       front = (W * 0.92) / singles.length;
     towers.reduce((x, a) => ((left[a] = x), x + (lanes(a) + 0.35) * unit), -W * 0.46);
-    const tile = Math.min(W * 0.066, (H * (box('.sky').top / innerHeight - 0.115)) / 16.6);
+    // On a phone: as few columns as fit above the text
+    const room = H * (box('.sky').top / innerHeight - 0.115),
+      fits = (n) => Math.min((W * 0.924) / n, room / (Math.ceil(toys.length / n) + 0.6));
+    let columns = 14;
+    while (columns < 30 && fits(columns + 1) > fits(columns)) columns++;
+    const tile = fits(columns);
     const seats = new Map([...toys].sort((a, b) => people.indexOf(a.who) - people.indexOf(b.who) || order.indexOf(a.pack) - order.indexOf(b.pack)).map((t, n) => [t, n]));
     F.authors = toys.map((t) => {
       const k = (seen[t.who] = (seen[t.who] ?? -1) + 1);
       if (tall) {
         const n = seats.get(t);
-        return [((n % 14) - 6.5) * tile, H / 2 - H * 0.115 - Math.floor(n / 14) * tile, 0, tile, 1];
+        return [((n % columns) - (columns - 1) / 2) * tile, H / 2 - H * 0.115 - Math.floor(n / columns) * tile, 0, tile, 1];
       }
       if (size[t.who] === 1) return [-W * 0.46 + (singles.indexOf(t.who) + 0.5) * front, -H * 0.42, 0, Math.min(front, unit) * 1.05, 1];
       const l = lanes(t.who);
       return [left[t.who] + ((k % l) + 0.5) * unit, floor + (Math.floor(k / l) + 0.5) * unit, 0, unit * 1.02, 1];
     });
     $('#tops').replaceChildren(
-      ...towers.slice(0, 4).map((a) => {
+      // A name needs free sky to its right, so it goes on the last of equally tall towers
+      ...towers.slice(0, 5).filter((a, i) => floors(a) - floors(towers[i + 1]) >= 2).map((a) => {
         const s = App.el('span', { textContent: `${D.authors[a][0]}, ${size[a]}` });
-        place(s, left[a] + (lanes(a) + 0.3) * unit, floor + (Math.ceil(size[a] / lanes(a)) - 0.5) * unit);
+        place(s, left[a] + (lanes(a) + 0.3) * unit, floor + (floors(a) - 0.5) * unit);
         return s;
       }),
     );
@@ -303,16 +322,19 @@
       ox = tall ? 0 : W * 0.25,
       oy = tall ? H * 0.3 : 0,
       pts = [];
-    for (let k = 0; k < 150; k++) {
-      const along = (k % 50) / 49,
-        lane = Math.floor(k / 50) - 1,
+    const stroke = Math.round(toys.length * 0.225),
+      arrow = stroke * 3,
+      dash = toys.length - arrow;
+    for (let k = 0; k < arrow; k++) {
+      const along = (k % stroke) / (stroke - 1),
+        lane = Math.floor(k / stroke) - 1,
         f = Math.abs(along * 2 - 1);
       pts.push([-5.4 + (1 - f) * 5 + lane * 0.85, 4 - along * 8, lane * 0.3]);
     }
-    for (let k = 0; k < toys.length - 150; k++) pts.push([1.4 + (Math.floor(k / 3) / Math.ceil((toys.length - 150) / 3)) * 4.8, -3.9 + (k % 3) * 0.72, (k % 3) * 0.3]);
+    for (let k = 0; k < dash; k++) pts.push([1.4 + (Math.floor(k / 3) / Math.ceil(dash / 3)) * 4.8, -3.9 + (k % 3) * 0.72, (k % 3) * 0.3]);
     F.setup = toys.map((t) => {
       const [x, y, z] = pts[(t.i * 97) % pts.length];
-      return [ox + x * u, oy + y * u, z, u * 1.15, 0.8];
+      return [ox + x * u, oy + y * u, z, u * Math.min(1.15, 17 / Math.sqrt(toys.length)), 0.8];
     });
     // The pile at the end
     const chunk = tall ? 0.95 : 1.5,
