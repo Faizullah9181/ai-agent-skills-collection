@@ -36,6 +36,7 @@ missing and carry on with the closest you have.
 | Dashboard or app screen | `scrolltide-ui` | `break-ui` |
 | Type, colour or spacing feels off | `better-typography`, `better-colors`, `better-layout` | |
 | Looks AI-made | `unslop` | `better-interface` |
+| App screen, form or table that is cluttered or wordy | `deslop-ui`; not for showpiece pages, where it strips the character | `break-ui` |
 | One animation | `animate` | `review-animations` |
 | Several things moving together | `choreograph` | `review-animations` |
 | Drag, swipe, sheet | `gestures` | `interrupt-ui` |
