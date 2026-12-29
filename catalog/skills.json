@@ -38,6 +38,7 @@
     "google-gemini": "Google Gemini",
     "google-labs-code": "Google Labs Code",
     "greensock": "GreenSock",
+    "gwevans": "Grant Evans",
     "heydamir": "Damir Sokolovsky",
     "heygen-com": "HeyGen",
     "iart-ai": "iart-ai",
@@ -4007,6 +4008,16 @@
       "tier": "extra",
       "use_when": "A Blender asset should be built from blocks, like Minecraft",
       "requires": "Blender"
+    },
+    {
+      "name": "deslop-ui",
+      "pack": "ui",
+      "repo": "gwevans/skills",
+      "path": "skills/deslop-ui",
+      "sha": "0215c2b578d84263fdcf993e3200d635beeb04e6",
+      "license": "MIT",
+      "tier": "extra",
+      "use_when": "An app screen, form, table or dashboard is cluttered or wordy, or you want rules that stop it getting that way while you build"
     }
   ]
 }

@@ -1,11 +1,11 @@
 # AI Agent Skills Collection
 
-**361 skills for Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot, by 78 authors, plus MCP
+**362 skills for Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot, by 79 authors, plus MCP
 servers and references. One command to set up, add and update them.**
 
 **[Browse every skill on the website](https://faizullah9181.github.io/ai-agent-skills-collection/)**
 
-[![The website: 361 skills as 3D toys around the words Hand your agent the right skill](site/preview.jpg)](https://faizullah9181.github.io/ai-agent-skills-collection/)
+[![The website: 362 skills as 3D toys around the words Hand your agent the right skill](site/preview.jpg)](https://faizullah9181.github.io/ai-agent-skills-collection/)
 
 Agent skills (`SKILL.md`) for engineering, UI and web design, 3D websites, animation, mascots, video,
 PowerPoint and slide decks. More kinds, such as model training and AI examples, will follow.
@@ -140,6 +140,7 @@ with or endorsed by any of them. If one is useful to you, star or follow the ori
 | [Fatih Aydost](https://github.com/fatihaydost) | 1 | [fatihaydost/brand-identity-skill](https://github.com/fatihaydost/brand-identity-skill) | [`fatihaydost`](skills/fatihaydost) | MIT |
 | [Georges Petrov](https://github.com/gmpetrov) | 1 | [gmpetrov/agent-screenplay](https://github.com/gmpetrov/agent-screenplay) | [`gmpetrov`](skills/gmpetrov) | MIT |
 | [Google Labs Code](https://github.com/google-labs-code) | 1 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | [`google-labs-code`](skills/google-labs-code) | Apache-2.0 |
+| [Grant Evans](https://github.com/gwevans) | 1 | [gwevans/skills](https://github.com/gwevans/skills) | [`gwevans`](skills/gwevans) | MIT |
 | [Damir Sokolovsky](https://github.com/heydamir) | 1 | [heydamir/unslop](https://github.com/heydamir/unslop) | [`heydamir`](skills/heydamir) | CC-BY-4.0 |
 | [img2x](https://github.com/img2threejs) | 1 | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | [`img2threejs`](skills/img2threejs) | Apache-2.0 |
 | [Jaksen Charles](https://github.com/Jaksenc) | 1 | [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) | [`jaksenc`](skills/jaksenc) | MIT |

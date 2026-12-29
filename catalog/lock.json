@@ -564,6 +564,11 @@
     "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
     "hash": "d07da6ec1b5e4c7ac95701cc62efd3d9cf8d3dc02eb1e5d603b86c9bce488fe5"
   },
+  "deslop-ui": {
+    "repo": "gwevans/skills",
+    "sha": "0215c2b578d84263fdcf993e3200d635beeb04e6",
+    "hash": "86437fe946946724ec9a797045b23ac2ad8820fea04910e4a5ce8b8177e5309f"
+  },
   "device-frames": {
     "repo": "ibelick/skills",
     "sha": "62ac2c76e189f040b8088e45be3ff4508b04f1b1",

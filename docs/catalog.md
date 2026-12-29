@@ -8,7 +8,7 @@ may be used but not redistributed, so `install` downloads them from their author
 
 ## ui
 
-Interface craft: type, colour, spacing, buttons, badges, states and review (37 skills)
+Interface craft: type, colour, spacing, buttons, badges, states and review (38 skills)
 
 | Skill | Author | Tier | Use it when | Needs | Source | Licence |
 |---|---|---|---|---|---|---|
@@ -34,6 +34,7 @@ Interface craft: type, colour, spacing, buttons, badges, states and review (37 s
 | [`craft-states`](../skills/diego3g/craft-states/SKILL.md) | Diego Fernandes | extra | Designing a new screen or checking whether empty, loading and error states are missing | none | [diego3g/craft](https://github.com/diego3g/craft/tree/a61231f83f6c299663858a25369681643aa14a6e/skills/craft-states) | MIT |
 | [`create-design-md`](../skills/ibelick/create-design-md/SKILL.md) | Julien Thibeaut | extra | A project has design decisions scattered in CSS and components and agents keep drifting | Browser access for URL mode | [ibelick/skills](https://github.com/ibelick/skills/tree/62ac2c76e189f040b8088e45be3ff4508b04f1b1/skills/create-design-md) | MIT |
 | [`dashboard-design`](../skills/abdiraimov-otabek/dashboard-design/SKILL.md) | Otabek Abdiraimov | extra | Designing a dashboard | none | [abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill/tree/16253ae8fdb9a04c397baa3f58afc1de90b82d06/skills/dashboard-design) | MIT |
+| [`deslop-ui`](../skills/gwevans/deslop-ui/SKILL.md) | Grant Evans | extra | An app screen, form, table or dashboard is cluttered or wordy, or you want rules that stop it getting that way while you build | none | [gwevans/skills](https://github.com/gwevans/skills/tree/0215c2b578d84263fdcf993e3200d635beeb04e6/skills/deslop-ui) | MIT |
 | [`device-frames`](../skills/ibelick/device-frames/SKILL.md) | Julien Thibeaut | extra | Putting a screenshot in a device | none | [ibelick/skills](https://github.com/ibelick/skills/tree/62ac2c76e189f040b8088e45be3ff4508b04f1b1/skills/device-frames) | MIT |
 | [`emil-prototype`](../skills/emilkowalski/emil-prototype/SKILL.md) | Emil Kowalski | extra | Comparing component directions | none | [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/prototype) | MIT |
 | [`extract-taste`](../skills/ibelick/extract-taste/SKILL.md) | Julien Thibeaut | extra | You have a reference you like and want the agent to study its real values | Node 18+ and Chrome/Chromium; ffmpeg for video; degrades without them | [ibelick/skills](https://github.com/ibelick/skills/tree/62ac2c76e189f040b8088e45be3ff4508b04f1b1/skills/extract-taste) | MIT |
